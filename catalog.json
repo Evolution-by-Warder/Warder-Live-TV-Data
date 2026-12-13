@@ -388,7 +388,7 @@
     {
       "id": "cz:prahatv",
       "name": "Praha TV",
-      "hls": "https://vysilani.zaktv.cz/broadcast/hls/ptv/index.m3u8",
+      "hls": "https://1977134029.rsc.cdn77.org/1977134029/index.m3u8",
       "source_page": "https://prahatv.eu/",
       "country": "Česko",
       "language": "Čeština",
@@ -600,6 +600,126 @@
       "category": "Ekonomika",
       "provider": "Yahoo Finance",
       "badge": "YAHOOF"
+    },
+    {
+      "id": "cz:plzentv",
+      "name": "Plzeň TV",
+      "hls": "https://vysilani.zaktv.cz/broadcast/hls/ptv/index.m3u8",
+      "source_page": "https://tv.plzen.cz/",
+      "country": "Česko",
+      "language": "Čeština",
+      "language_code": "CS",
+      "provider": "Plzeň TV",
+      "category": "Regionálne",
+      "badge": "PTV"
+    },
+    {
+      "id": "cz:jc1",
+      "name": "JČ1",
+      "hls": "https://stream.jc1.cz/hls/jc1.m3u8",
+      "source_page": "https://www.jc1.cz/",
+      "country": "Česko",
+      "language": "Čeština",
+      "language_code": "CS",
+      "provider": "JČ1",
+      "category": "Regionálne",
+      "badge": "JČ1"
+    },
+    {
+      "id": "cz:usteckatv",
+      "name": "Ústecká TV",
+      "hls": "https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8",
+      "source_page": "https://www.usteckatv.cz/",
+      "country": "Česko",
+      "language": "Čeština",
+      "language_code": "CS",
+      "provider": "Ústecká TV",
+      "category": "Regionálne",
+      "badge": "ÚTV"
+    },
+    {
+      "id": "cz:vctv",
+      "name": "Východočeská televize V1",
+      "hls": "https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8",
+      "source_page": "https://vzpravy.cz/hd",
+      "country": "Česko",
+      "language": "Čeština",
+      "language_code": "CS",
+      "provider": "Východočeská televize V1",
+      "category": "Regionálne",
+      "badge": "VČTV"
+    },
+    {
+      "id": "cz:tvbrno1",
+      "name": "TV Brno 1",
+      "hls": "https://stream.polar.cz/tvbrno1/tvbrno1live-1/playlist.m3u8",
+      "source_page": "https://tvbrno1.cz/hd",
+      "country": "Česko",
+      "language": "Čeština",
+      "language_code": "CS",
+      "provider": "TV Brno 1",
+      "category": "Regionálne",
+      "badge": "BRNO1"
+    },
+    {
+      "id": "cz:polar",
+      "name": "Polar TV",
+      "hls": "https://stream.polar.cz/polar/polarlive-1/playlist.m3u8",
+      "source_page": "https://polar.cz/",
+      "country": "Česko",
+      "language": "Čeština",
+      "language_code": "CS",
+      "provider": "Polar TV",
+      "category": "Regionálne",
+      "badge": "POLAR"
+    },
+    {
+      "id": "cz:ockostar",
+      "name": "Óčko Star",
+      "hls": "https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8",
+      "source_page": "https://ocko.tv/zive?channel=star",
+      "country": "Česko",
+      "language": "Čeština",
+      "language_code": "CS",
+      "provider": "Óčko Star",
+      "category": "Hudba",
+      "badge": "STAR"
+    },
+    {
+      "id": "cz:retromusic",
+      "name": "Retro Music Television",
+      "hls": "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8",
+      "source_page": "https://www.rrtv.gov.cz/files/lic/l3106.pdf",
+      "country": "Česko",
+      "language": "Čeština",
+      "language_code": "CS",
+      "provider": "Retro Music Television",
+      "category": "Hudba",
+      "badge": "RETRO"
+    },
+    {
+      "id": "sk:lifetv",
+      "name": "Life TV",
+      "hls": "https://lifetv.mpks.sk/s.m3u8",
+      "source_page": "https://www.lifetv.sk/nazivo/",
+      "country": "Slovensko",
+      "language": "Slovenčina",
+      "language_code": "SK",
+      "provider": "Life TV",
+      "category": "Kultúra",
+      "badge": "LIFE"
+    },
+    {
+      "id": "sk:mocenok",
+      "name": "Televízia Močenok",
+      "hls": "https://5ca49f2417d90.streamlock.net/mocenok/livestream/playlist.m3u8",
+      "source_page": "https://mocenok.sk/",
+      "country": "Slovensko",
+      "language": "Slovenčina",
+      "language_code": "SK",
+      "provider": "Televízia Močenok",
+      "category": "Regionálne",
+      "badge": "MOČ"
     }
   ]
 }
