@@ -720,6 +720,126 @@
       "provider": "Televízia Močenok",
       "category": "Regionálne",
       "badge": "MOČ"
+    },
+    {
+      "id": "cn:cgtnru",
+      "name": "CGTN Russian",
+      "country": "Čína",
+      "language": "Ruština",
+      "language_code": "RU",
+      "category": "Správy",
+      "source_page": "https://russian.cgtn.com/",
+      "hls": "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
+      "provider": "CGTN",
+      "badge": "CGTN"
+    },
+    {
+      "id": "cn:cgtnfr",
+      "name": "CGTN Français",
+      "country": "Čína",
+      "language": "Francúzština",
+      "language_code": "FR",
+      "category": "Správy",
+      "source_page": "https://francais.cgtn.com/",
+      "hls": "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8",
+      "provider": "CGTN",
+      "badge": "CGTN"
+    },
+    {
+      "id": "cn:cgtnar",
+      "name": "CGTN Arabic",
+      "country": "Čína",
+      "language": "Arabčina",
+      "language_code": "AR",
+      "category": "Správy",
+      "source_page": "https://arabic.cgtn.com/",
+      "hls": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
+      "provider": "CGTN",
+      "badge": "CGTN"
+    },
+    {
+      "id": "us:ewtn",
+      "name": "EWTN Europe",
+      "country": "USA",
+      "language": "Angličtina",
+      "language_code": "EN",
+      "category": "Kultúra",
+      "source_page": "https://www.ewtn.com/tv/watch-live",
+      "hls": "https://cdn3.wowza.com/1/T2NXeHF6UGlGbHY3/WFluRldQ/hls/live/playlist.m3u8",
+      "provider": "EWTN Europe",
+      "badge": "EWTN"
+    },
+    {
+      "id": "cn:cgtndoc",
+      "name": "CGTN Documentary",
+      "country": "Čína",
+      "language": "Angličtina",
+      "language_code": "EN",
+      "category": "Dokumenty",
+      "source_page": "https://www.cgtn.com/channel/documentary",
+      "hls": "https://english-livebkali.cgtn.com/live/doccgtn.m3u8",
+      "provider": "CGTN",
+      "badge": "CGTN"
+    },
+    {
+      "id": "cz:currenttime",
+      "name": "Current Time",
+      "country": "Česko",
+      "language": "Ruština",
+      "language_code": "RU",
+      "category": "Správy",
+      "source_page": "https://www.currenttime.tv/",
+      "hls": "https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8",
+      "provider": "Current Time",
+      "badge": "CT"
+    },
+    {
+      "id": "cz:elektrika",
+      "name": "Elektrika TV",
+      "country": "Česko",
+      "language": "Čeština",
+      "language_code": "CS",
+      "category": "Veda",
+      "source_page": "https://elektrika.cz/",
+      "hls": "https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8",
+      "provider": "Elektrika TV",
+      "badge": "E.TV"
+    },
+    {
+      "id": "sk:nztv",
+      "name": "TV Nové Zámky",
+      "country": "Slovensko",
+      "language": "Slovenčina",
+      "language_code": "SK",
+      "category": "Regionálne",
+      "source_page": "https://www.nztv.eu/nazivo/",
+      "hls": "https://livestream.lznet.work/hls/nztv-playout/index.m3u8",
+      "provider": "TV Nové Zámky",
+      "badge": "NZTV"
+    },
+    {
+      "id": "sk:ruzinov",
+      "name": "TVRegión (TV Ružinov)",
+      "country": "Slovensko",
+      "language": "Slovenčina",
+      "language_code": "SK",
+      "category": "Regionálne",
+      "source_page": "https://tvr.sk/live-vysielanie/",
+      "hls": "https://cdnsk003.panaccess.com/local/Ruzinov/index.m3u8",
+      "provider": "TVRegión (TV Ružinov)",
+      "badge": "TVR"
+    },
+    {
+      "id": "sk:liptov",
+      "name": "TV Liptov",
+      "country": "Slovensko",
+      "language": "Slovenčina",
+      "language_code": "SK",
+      "category": "Regionálne",
+      "source_page": "https://www.tvliptov.sk/live",
+      "hls": "https://stream.csweb.sk/tvturiec/tvliptov.stream/playlist.m3u8",
+      "provider": "TV Liptov",
+      "badge": "LIPTOV"
     }
   ]
 }
