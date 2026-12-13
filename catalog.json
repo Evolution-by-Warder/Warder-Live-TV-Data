@@ -222,6 +222,90 @@
       "provider": "Doordarshan",
       "category": "Správy",
       "badge": "DD"
+    },
+    {
+      "id": "ebc:tv-brasil",
+      "name": "TV Brasil",
+      "hls": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
+      "source_page": "https://tvbrasil.ebc.com.br/",
+      "country": "Brazília",
+      "language": "Portugalčina",
+      "language_code": "PT",
+      "provider": "EBC",
+      "category": "Všeobecné",
+      "badge": "BRASIL"
+    },
+    {
+      "id": "al-arabiya:arabic",
+      "name": "Al Arabiya",
+      "hls": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_720p/chunks.m3u8",
+      "source_page": "https://www.alarabiya.net/",
+      "country": "Saudská Arábia",
+      "language": "Arabčina",
+      "language_code": "AR",
+      "provider": "Al Arabiya",
+      "category": "Správy",
+      "badge": "ARA"
+    },
+    {
+      "id": "abc-au:news",
+      "name": "ABC News Australia",
+      "hls": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_7.m3u8",
+      "source_page": "https://www.abc.net.au/news/newschannel",
+      "country": "Austrália",
+      "language": "Angličtina",
+      "language_code": "EN",
+      "provider": "ABC",
+      "category": "Správy",
+      "badge": "ABCAU"
+    },
+    {
+      "id": "medi1:arabic",
+      "name": "Medi 1 TV Arabic",
+      "hls": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/corp/83_medi1tv-arabic_g90v4ec_360p/chunks.m3u8",
+      "source_page": "https://medi1tv.com/fr/live-medi1tv-arabic",
+      "country": "Maroko",
+      "language": "Arabčina",
+      "language_code": "AR",
+      "provider": "Medi 1 TV",
+      "category": "Správy",
+      "badge": "M1"
+    },
+    {
+      "id": "arirang:tv",
+      "name": "Arirang TV",
+      "hls": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b1256000_sleng.m3u8",
+      "source_page": "https://www.arirang.com/",
+      "country": "Južná Kórea",
+      "language": "Angličtina",
+      "language_code": "EN",
+      "provider": "Arirang",
+      "category": "Kultúra",
+      "badge": "ARI"
+    },
+    {
+      "id": "dw:english",
+      "name": "DW English",
+      "hls": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream01/streamPlaylist.m3u8",
+      "source_page": "https://www.dw.com/en/live-tv/s-100825",
+      "country": "Nemecko",
+      "language": "Angličtina",
+      "language_code": "EN",
+      "provider": "Deutsche Welle",
+      "category": "Správy",
+      "badge": "DW"
+    },
+    {
+      "id": "nhk:world-japan",
+      "name": "NHK WORLD-JAPAN",
+      "hls": "https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",
+      "source_page": "https://www3.nhk.or.jp/nhkworld/en/live/",
+      "country": "Japonsko",
+      "language": "Angličtina",
+      "language_code": "EN",
+      "provider": "NHK",
+      "category": "Správy a kultúra",
+      "badge": "NHK"
     }
   ]
 }
