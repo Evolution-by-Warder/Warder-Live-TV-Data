@@ -30,6 +30,42 @@
       "name": "Euronews English",
       "hls": "https://cdn-euronews.akamaized.net/live/eds/euronews-en/25080/euronews-en-avc1_360000=13-mp4a_143200_eng=2.m3u8",
       "source_page": "https://www.euronews.com/live"
+    },
+    {
+      "id": "trt:world",
+      "name": "TRT World",
+      "hls": "https://tv-trtworld.medya.trt.com.tr/master_720.m3u8",
+      "source_page": "https://www.trtworld.com/video/tv",
+      "country": "Turecko",
+      "language": "Angličtina",
+      "language_code": "EN",
+      "provider": "TRT",
+      "category": "Správy",
+      "badge": "TRTW"
+    },
+    {
+      "id": "trt:arabi",
+      "name": "TRT Arabi",
+      "hls": "https://tv-trtarabi.medya.trt.com.tr/master_720.m3u8",
+      "source_page": "https://www.trtarabi.com/",
+      "country": "Turecko",
+      "language": "Arabčina",
+      "language_code": "AR",
+      "provider": "TRT",
+      "category": "Správy",
+      "badge": "TRTA"
+    },
+    {
+      "id": "trt:haber",
+      "name": "TRT Haber",
+      "hls": "https://tv-trthaber.medya.trt.com.tr/master_720.m3u8",
+      "source_page": "https://www.trthaber.com/canli-yayin-izle/trt-haber/",
+      "country": "Turecko",
+      "language": "Turečtina",
+      "language_code": "TR",
+      "provider": "TRT",
+      "category": "Správy",
+      "badge": "TRTH"
     }
   ]
 }
