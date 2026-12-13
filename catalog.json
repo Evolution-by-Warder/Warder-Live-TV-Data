@@ -26843,5 +26843,8 @@
     {"id":"iptv:canneslerinstv.fr","name":"Cannes Lerins TV","country":"Francúzsko","language":"Francúzština","language_code":"FR","category":"Všeobecné","provider":"Cannes Lerins TV · neoverené","badge":"CANN","source_page":"https://lerinstvradio.fr/","playback_status":"manifest_verified","source_kind":"public_distribution","discovery":"TVradioZap","media":[{"type":"hls","url":"https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8"}]},
     {"id":"regional:dcmtv.fr","name":"DCM TV","country":"Francúzsko","language":"Francúzština","language_code":"FR","category":"Regionálne","provider":"DCM TV · neoverené","badge":"DCMT","source_page":"https://www.dcmtv.fr/","playback_status":"manifest_verified","source_kind":"public_distribution","discovery":"TVradioZap","media":[{"type":"hls","url":"https://vdo.pro-fhi.net:3060/stream/play.m3u8"}]},
     {"id":"iptv:handicaptv.fr","name":"HANDICAP TV","country":"Francúzsko","language":"Francúzština","language_code":"FR","category":"Životný štýl","provider":"HANDICAP TV · neoverené","badge":"HAND","source_page":"https://www.handicaptv.tv/","playback_status":"manifest_verified","source_kind":"public_distribution","discovery":"TVradioZap","media":[{"type":"hls","url":"https://srv.webtvmanager.fr:3697/stream/play.m3u8"}]}
+  ],
+  "web_live": [
+    {"id":"web:ta3","name":"TA3","source_page":"https://www.ta3.com/live"}
   ]
 }
