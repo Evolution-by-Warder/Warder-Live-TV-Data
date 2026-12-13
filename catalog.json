@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "channels": [
+    {
+      "id": "france24:english",
+      "name": "France 24 English",
+      "hls": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_900.m3u8",
+      "source_page": "https://howtowatch.france24.com/en/"
+    },
+    {
+      "id": "france24:french",
+      "name": "France 24 Français",
+      "hls": "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_2300.m3u8",
+      "source_page": "https://howtowatch.france24.com/en/"
+    },
+    {
+      "id": "france24:spanish",
+      "name": "France 24 Español",
+      "hls": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_900.m3u8",
+      "source_page": "https://howtowatch.france24.com/en/"
+    },
+    {
+      "id": "france24:arabic",
+      "name": "France 24 Arabic",
+      "hls": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_900.m3u8",
+      "source_page": "https://howtowatch.france24.com/en/"
+    },
+    {
+      "id": "euronews:english",
+      "name": "Euronews English",
+      "hls": "https://cdn-euronews.akamaized.net/live/eds/euronews-en/25080/euronews-en-avc1_360000=13-mp4a_143200_eng=2.m3u8",
+      "source_page": "https://www.euronews.com/live"
+    }
+  ]
+}
