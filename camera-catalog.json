@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "rows": [
+    ["cam:warder:bs:hope-town-harbour","Hope Town – prístav a maják","https://htsc-mini-s.tail346808.ts.net/camera/index.m3u8",{"country":"Bahamy","camera":true,"badge":"CAM","category":"Prístavy","provider":"Hope Town Sailing Club"}],
+    ["cam:warder:bs:bimini-radio-beach","Bimini – Radio Beach","https://cam.northbiminibnb.com/hls/bimini/index.m3u8",{"country":"Bahamy","camera":true,"badge":"CAM","category":"Pláže","provider":"Blue Tulip Cottage"}],
+    ["cam:warder:bs:squires-estate","Governor’s Harbour – Squires Estate",null,{"country":"Bahamy","camera":true,"badge":"CAM","category":"Prístavy","provider":"Squires Estate","camera_page":"https://api.wetmet.net/widgets/stream/frame.php?uid=6da9a5e49706edddf31814e58670654c"}],
+    ["cam:warder:bs:baha-mar-cable-beach","Nassau – Baha Mar, Cable Beach",null,{"country":"Bahamy","camera":true,"badge":"CAM","category":"Pláže","provider":"Baha Mar / HDOnTap","camera_page":"https://hdontap.com/stream/541510/baha-mar-nassau-bahamas-live-webcam/"}]
+  ]
+}
