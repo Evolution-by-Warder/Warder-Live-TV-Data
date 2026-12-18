@@ -161,9 +161,10 @@
     {
       "id": "albany",
       "title": "New Providence – Albany",
-      "status": "image-only-in-directory",
+      "status": "offline-in-source",
       "url": "https://www.livebeaches.com/webcams/albany-the-bahamas-live-webcam/",
-      "note": "Katalóg ukazuje obrázok, bez potvrdeného videa."
+      "note": "Samostatný zdroj Skyline Albany Marina je v aktuálnom zobrazení označený OFFLINE; LiveBeaches ponúka len obrázok.",
+      "operator_url": "https://www.skylinewebcams.com/en/webcam/bahamas/new-providence/nassau/albany-marina.html"
     },
     {
       "id": "sanctuary",
@@ -318,6 +319,14 @@
       "url": "https://www.youtube.com/results?search_query=Love+Beach+Live+Cam+Nassau+Bahamas",
       "status": "recordings-only-on-check",
       "note": "Vyhľadávanie vrátilo staršie publikované záznamy, bez potvrdeného aktuálneho živého prenosu."
+    },
+    {
+      "id": "harbour-island-sunrise",
+      "title": "Harbour Island – východ slnka nad Atlantikom",
+      "url": "https://webcamscaribbean.com/harbour-island/",
+      "status": "offline-in-source",
+      "note": "Podľa stránky je vlastný prenos prerušený od 12. decembra. Náhradný prehrávač ukazuje Squires Estate, Governor’s Harbour, 52 km odtiaľ; nepočítať druhý raz."
     }
-  ]
+  ],
+  "validation_note": "Živý obraz z náhradného prehrávača alebo z druhého zobrazenia tej istej kamery (napr. Twitch vs. časozber) sa nepočíta. Pred zaradením overiť skutočnú polohu a identitu prehrávača."
 }
