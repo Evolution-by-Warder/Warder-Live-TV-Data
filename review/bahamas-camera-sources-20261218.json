@@ -77,9 +77,9 @@
     {
       "id": "port-bimini",
       "title": "Bimini – výletný prístav",
-      "status": "provider-player",
+      "status": "unverified",
       "url": "https://www.ptztv.live/port-bimini-webcam/",
-      "note": "PTZtv; nie je to Radio Beach."
+      "note": "Video sa v prehliadači nepotvrdilo; stránka po odmietnutí voliteľného súhlasu ponúkla predplatné."
     },
     {
       "id": "squires",
@@ -98,9 +98,9 @@
     {
       "id": "bita",
       "title": "Green Turtle Cay – Bita Bay",
-      "status": "unverified",
+      "status": "player-reports-missing",
       "url": "https://abacosun.com/2017/08/03/the-view-from-here-bita-bay-webcam/",
-      "note": "Staršia referencia. Aktuálny video stream nepotvrdený."
+      "note": "Verejný Nest prehrávač hlási, že kamera nie je dostupná."
     },
     {
       "id": "turtle",
@@ -119,9 +119,9 @@
     {
       "id": "baha-mar",
       "title": "Nassau – Baha Mar",
-      "status": "provider-player",
+      "status": "live-decoded-expiring",
       "url": "https://hdontap.com/stream/541510/baha-mar-nassau-bahamas-live-webcam/",
-      "note": "Samostatný záber. Prehrávač poskytuje dočasnú adresu; priame dekódovanie v teste neprešlo."
+      "note": "Oficiálny prehrávač a čerstvá adresná relácia: dekódované 3 odlišné snímky. Overené načítanie pri otvorení, nie na boxe."
     },
     {
       "id": "nassau-harbour-beach",
@@ -133,30 +133,30 @@
     {
       "id": "paradise-harbour",
       "title": "Paradise Island – prístav",
-      "status": "unresolved-identity",
+      "status": "unverified",
       "url": "https://worldcam.eu/webcams/north-america/the-bahamas/10678-nassau-paradise-island",
-      "note": "Samostatnú identitu oproti ostatným záberom z Nassau treba potvrdiť."
+      "note": "Oficiálny PTZtv prehrávač neukázal video; po odmietnutí voliteľného súhlasu ponúkol predplatné."
     },
     {
       "id": "settlement",
       "title": "Green Turtle Cay – Settlement Creek / New Plymouth",
-      "status": "unverified",
+      "status": "recordings-only-on-check",
       "url": "https://abacosun.com/2026/06/12/abaco-webcams/",
-      "note": "Zostrih prístavu nie je živý stream. Priamy zdroj Abaco Travelers nepotvrdený."
+      "note": "Oficiálny kanál Abaco Travelers /live ukázal staršie ukončené vysielania, nie aktuálny stream."
     },
     {
       "id": "calypso",
       "title": "Elbow Cay – Calypso",
-      "status": "provider-player",
+      "status": "live-decoded-browser",
       "url": "https://calypsobahamas.com/beach-cam-wx/",
-      "note": "Samostatná pláž, prevádzkovateľ používa webový prehrávač Nest."
+      "note": "Verejný Nest prehrávač ukázal LIVE, dekódoval 1280 px a čas videa postupoval 7,7→67,8 s. Test42 tento zdroj nevie priamo použiť."
     },
     {
       "id": "port-nassau",
       "title": "Nassau – výletný prístav",
-      "status": "provider-player",
+      "status": "unverified",
       "url": "https://www.ptztv.live/port-nassau-webcam/",
-      "note": "Oficiálny verejný prehrávač; trvalý priamy zdroj nepotvrdený."
+      "note": "Oficiálny prehrávač nedekódoval video ani po stlačení Play."
     },
     {
       "id": "albany",
@@ -238,9 +238,9 @@
     {
       "id": "sampson",
       "title": "Sampson Cay – North Bay",
-      "status": "provider-player",
+      "status": "not-live-at-check",
       "url": "https://www.saveexumaalliance.org/live-camera",
-      "note": "Coastal Camera Network, priame prehrávanie v plugine nepotvrdené."
+      "note": "Prevádzkovateľov prehrávač hlási, že vysielanie ešte nezačalo alebo sa skončilo."
     },
     {
       "id": "tour-exuma",
@@ -255,6 +255,13 @@
       "status": "recording",
       "url": "https://www.livebeaches.com/caribbean/bahamas/",
       "note": "Nie je live."
+    },
+    {
+      "id": "cape-eleuthera",
+      "title": "Cape Eleuthera – prístav",
+      "status": "live-decoded-browser",
+      "url": "https://www.twitch.tv/capeeleuthera",
+      "note": "Stránka označuje konkrétny kanál LIVE; obraz mal 1600 px a video sa prehrávalo. Existujúca voliteľná trasa Twitch vyžaduje StreamlinkProxy; neotestované na fyzickom prijímači."
     }
   ]
 }
