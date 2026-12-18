@@ -1,0 +1,257 @@
+{
+  "country": "Bahamy",
+  "checked_at": "2026-12-18",
+  "policy": "Zaradiť až verejný, prehrateľný a neduplicitný zdroj; report sa nečíta ako katalóg.",
+  "sources": {
+    "worldcam": "https://worldcam.eu/webcams/north-america/the-bahamas",
+    "livebeaches": "https://www.livebeaches.com/caribbean/bahamas/",
+    "livebeaches2": "https://www.livebeaches.com/caribbean/bahamas/page/2/",
+    "webcamtaxi": "https://www.webcamtaxi.com/en/bahamas.html",
+    "camguide": "https://camguide.net/bahamas/",
+    "webcamexplore": "https://www.webcamexplore.com/countries/bahamas",
+    "travelcam": "https://travel-cam.net/en/webcams/bahamas"
+  },
+  "index_entries": {
+    "worldcam": [
+      "port-bimini",
+      "squires",
+      "bengal",
+      "bita",
+      "turtle",
+      "atlantis",
+      "baha-mar",
+      "nassau-harbour-beach",
+      "paradise-harbour"
+    ],
+    "livebeaches": [
+      "calypso",
+      "settlement",
+      "turtle",
+      "port-nassau",
+      "paradise-harbour",
+      "bengal",
+      "atlantis",
+      "squires",
+      "tour-exuma",
+      "albany",
+      "tour-aerial",
+      "sanctuary"
+    ],
+    "livebeaches2": [
+      "bengal",
+      "old-bahama"
+    ],
+    "camguide": [
+      "old-bahama",
+      "sanctuary",
+      "port-nassau",
+      "hospital",
+      "lucaya-pool",
+      "nassau-panorama",
+      "turtle",
+      "nassau-weather",
+      "nassau-villa",
+      "new-plymouth-sunset"
+    ],
+    "webcamexplore": [
+      "calypso",
+      "old-bahama"
+    ],
+    "travelcam": [
+      "baha-mar",
+      "paradise-harbour",
+      "port-nassau",
+      "atlantis",
+      "squires"
+    ],
+    "webcamtaxi": []
+  },
+  "source_notes": {
+    "webcamtaxi": "Krajinský index odkazuje na Abaco Islands, Grand Bahama, Green Turtle Cay a New Providence. V dostupnom renderovaní sa samostatné bahamské videá nenačítali; nemožno ho označiť za úplne vyťažený.",
+    "travelcam": "Päť pravidelných snímok odkazuje na už spracované lokality; nejde o nové videá."
+  },
+  "feeds": [
+    {
+      "id": "port-bimini",
+      "title": "Bimini – výletný prístav",
+      "status": "provider-player",
+      "url": "https://www.ptztv.live/port-bimini-webcam/",
+      "note": "PTZtv; nie je to Radio Beach."
+    },
+    {
+      "id": "squires",
+      "title": "Eleuthera – Governor’s Harbour, Squires Estate",
+      "status": "live-decoded-expiring",
+      "url": "https://squiresestatebahamas.com/webcam/",
+      "note": "Zdrojové video dekódovalo tri rôzne snímky. Pevná URL nebude fungovať dlhodobo."
+    },
+    {
+      "id": "bengal",
+      "title": "Green Turtle Cay – Bengal House",
+      "status": "image-only",
+      "url": "https://www.bengal-house.com/camera",
+      "note": "Prevádzkovateľ ponúka obrázok, nie potvrdený súvislý stream."
+    },
+    {
+      "id": "bita",
+      "title": "Green Turtle Cay – Bita Bay",
+      "status": "unverified",
+      "url": "https://abacosun.com/2017/08/03/the-view-from-here-bita-bay-webcam/",
+      "note": "Staršia referencia. Aktuálny video stream nepotvrdený."
+    },
+    {
+      "id": "turtle",
+      "title": "Green Turtle Cay – marina, White Sound",
+      "status": "player-unavailable-on-check",
+      "url": "https://greenturtleclub.com/webcam/",
+      "note": "Oficiálny prehrávač sa nepodarilo otvoriť; v katalógoch je aj náhradný Hope Town, ten nepočítať druhý raz."
+    },
+    {
+      "id": "atlantis",
+      "title": "Nassau – Atlantis",
+      "status": "existing-test42",
+      "url": "https://www.earthcam.com/world/bahamas/nassau/?cam=bahamas",
+      "note": "Pôvodná položka; nový priamy stream nepotvrdený."
+    },
+    {
+      "id": "baha-mar",
+      "title": "Nassau – Baha Mar",
+      "status": "provider-player",
+      "url": "https://hdontap.com/stream/541510/baha-mar-nassau-bahamas-live-webcam/",
+      "note": "Samostatný záber. Prehrávač poskytuje dočasnú adresu; priame dekódovanie v teste neprešlo."
+    },
+    {
+      "id": "nassau-harbour-beach",
+      "title": "Nassau – Harbor and beach",
+      "status": "unresolved-identity",
+      "url": "https://worldcam.eu/webcams/north-america/the-bahamas/13032-nassau-harbor-and-beach",
+      "note": "Pred vložením porovnať s Port Nassau, Paradise Island a Atlantis."
+    },
+    {
+      "id": "paradise-harbour",
+      "title": "Paradise Island – prístav",
+      "status": "unresolved-identity",
+      "url": "https://worldcam.eu/webcams/north-america/the-bahamas/10678-nassau-paradise-island",
+      "note": "Samostatnú identitu oproti ostatným záberom z Nassau treba potvrdiť."
+    },
+    {
+      "id": "settlement",
+      "title": "Green Turtle Cay – Settlement Creek / New Plymouth",
+      "status": "unverified",
+      "url": "https://abacosun.com/2026/06/12/abaco-webcams/",
+      "note": "Zostrih prístavu nie je živý stream. Priamy zdroj Abaco Travelers nepotvrdený."
+    },
+    {
+      "id": "calypso",
+      "title": "Elbow Cay – Calypso",
+      "status": "provider-player",
+      "url": "https://calypsobahamas.com/beach-cam-wx/",
+      "note": "Samostatná pláž, prevádzkovateľ používa webový prehrávač Nest."
+    },
+    {
+      "id": "port-nassau",
+      "title": "Nassau – výletný prístav",
+      "status": "provider-player",
+      "url": "https://www.ptztv.live/port-nassau-webcam/",
+      "note": "Oficiálny verejný prehrávač; trvalý priamy zdroj nepotvrdený."
+    },
+    {
+      "id": "albany",
+      "title": "New Providence – Albany",
+      "status": "image-only-in-directory",
+      "url": "https://www.livebeaches.com/webcams/albany-the-bahamas-live-webcam/",
+      "note": "Katalóg ukazuje obrázok, bez potvrdeného videa."
+    },
+    {
+      "id": "sanctuary",
+      "title": "Grand Bahama – Sanctuary Bay / delfíny",
+      "status": "unverified",
+      "url": "https://ipcamlive.com/player/player.php?alias=5dd175843119e&autoplay=true",
+      "note": "Dohľadaný pravdepodobný zdroj UNEXSO; bez dekódovania, totožnosť záberu ešte treba potvrdiť."
+    },
+    {
+      "id": "old-bahama",
+      "title": "West End – Old Bahama Bay",
+      "status": "inactive-or-mislabelled",
+      "url": "https://www.cruisingearth.com/port-webcams/caribbean/west-end-bahamas2/",
+      "note": "Známa kamera je označená ako nefunkčná. Náhradný zdroj V_I168MM-ik je Soggy Dollar (BVI), nie Bahamy."
+    },
+    {
+      "id": "lucaya-pool",
+      "title": "Port Lucaya – bazén v Bell Channel Bay",
+      "status": "unverified",
+      "url": "https://camguide.net/bahamas/grand-bahama/freeport/pool/",
+      "note": "UNEXSO/Port Lucaya má verejný kandidátsky prehrávač, obraz v teste nepotvrdený."
+    },
+    {
+      "id": "hospital",
+      "title": "Nassau – Princess Margaret Hospital",
+      "status": "unverified",
+      "url": "https://camguide.net/bahamas/providence/nassau/paradise/",
+      "note": "Nájdená karta, bez potvrdeného priameho streamu."
+    },
+    {
+      "id": "nassau-panorama",
+      "title": "Nassau – panoráma ostrovov",
+      "status": "unverified",
+      "url": "https://camguide.net/bahamas/providence/nassau/panorama/",
+      "note": "Nájdená karta, bez potvrdeného priameho streamu."
+    },
+    {
+      "id": "nassau-weather",
+      "title": "Nassau – meteorologická panoráma",
+      "status": "unresolved-identity",
+      "url": "https://camguide.net/bahamas/providence/nassau/weather/",
+      "note": "Odkaz na EarthCam; bez potvrdenia inej kamery ako Atlantis."
+    },
+    {
+      "id": "nassau-villa",
+      "title": "Nassau – mólo pri vile",
+      "status": "unverified",
+      "url": "https://camguide.net/bahamas/providence/nassau/pier/",
+      "note": "Nájdená karta, bez potvrdeného priameho streamu."
+    },
+    {
+      "id": "new-plymouth-sunset",
+      "title": "New Plymouth – západ slnka",
+      "status": "unresolved-identity",
+      "url": "https://camguide.net/bahamas/green/new-plymouth/sunsets/",
+      "note": "Nepotvrdené, či je to samostatná kamera od prístavu Green Turtle Cay."
+    },
+    {
+      "id": "hope-town",
+      "title": "Elbow Cay – Hope Town prístav",
+      "status": "staged-direct",
+      "url": "https://www.hopetownsailingclub.com/page-18258",
+      "note": "Živý HLS a pohyb potvrdené."
+    },
+    {
+      "id": "bimini-radio",
+      "title": "Bimini – Radio Beach",
+      "status": "staged-direct",
+      "url": "https://cam.northbiminibnb.com/",
+      "note": "Živý HLS a pohyb potvrdené."
+    },
+    {
+      "id": "sampson",
+      "title": "Sampson Cay – North Bay",
+      "status": "provider-player",
+      "url": "https://www.saveexumaalliance.org/live-camera",
+      "note": "Coastal Camera Network, priame prehrávanie v plugine nepotvrdené."
+    },
+    {
+      "id": "tour-exuma",
+      "title": "Exuma Cays 4K prehliadka",
+      "status": "recording",
+      "url": "https://www.livebeaches.com/caribbean/bahamas/",
+      "note": "Nie je live."
+    },
+    {
+      "id": "tour-aerial",
+      "title": "Letecká prehliadka Bahám",
+      "status": "recording",
+      "url": "https://www.livebeaches.com/caribbean/bahamas/",
+      "note": "Nie je live."
+    }
+  ]
+}
