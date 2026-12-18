@@ -64,10 +64,13 @@
       "atlantis",
       "squires"
     ],
-    "webcamtaxi": []
+    "webcamtaxi": [
+      "old-bahama",
+      "bita"
+    ]
   },
   "source_notes": {
-    "webcamtaxi": "Krajinský index odkazuje na Abaco Islands, Grand Bahama, Green Turtle Cay a New Providence. V dostupnom renderovaní sa samostatné bahamské videá nenačítali; nemožno ho označiť za úplne vyťažený.",
+    "webcamtaxi": "Prejdené všetky štyri verejné regionálne stránky: Abaco Islands, Grand Bahama, Green Turtle Cay a New Providence. Obsahujú opis lokalít a blok Latest Webcams z iných krajín, nie ďalší bahamský video zoznam. Dva miestne odkazy odkazujú na už spracované Old Bahama Bay a Bita Bay.",
     "travelcam": "Päť pravidelných snímok odkazuje na už spracované lokality; nejde o nové videá."
   },
   "feeds": [
