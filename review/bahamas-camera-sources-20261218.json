@@ -290,6 +290,34 @@
       "url": "https://www.opencctv.org/cameras/bahamas",
       "status": "outside-scope",
       "note": "Položka v bahamskom výpise ukazuje Basseterre v Svätom Krištofovi a Nevise; nie kamera z Bahám."
+    },
+    {
+      "id": "hoopers-bay",
+      "title": "George Town – Hooper’s Bay",
+      "url": "https://www.webcamgalore.com/webcam/Bahamas/George-Town/30565.html",
+      "status": "offline-in-source",
+      "note": "Adresár označuje túto kameru ako offline; žiadny súčasný živý zdroj overený."
+    },
+    {
+      "id": "abaco-skyline-coast",
+      "title": "Abaco Islands – pobrežie",
+      "url": "https://www.skylinewebcams.com/en/webcam/bahamas/abaco-islands/treasure-cay/treasure-cay-beach.html",
+      "status": "offline-in-source",
+      "note": "Skyline v aktuálnom zobrazení uvádza OFFLINE; nezapočítať ako ďalšiu živú kameru."
+    },
+    {
+      "id": "staniel-cay-youtube",
+      "title": "Staniel Cay – počasie",
+      "url": "https://www.youtube.com/results?search_query=Staniel+Cay+Bahamas+Live+Cam",
+      "status": "unverified",
+      "note": "Nájdené staršie video označené 'Live Cam'; aktuálne vysielanie nepotvrdené."
+    },
+    {
+      "id": "love-beach-youtube",
+      "title": "Nassau – Love Beach",
+      "url": "https://www.youtube.com/results?search_query=Love+Beach+Live+Cam+Nassau+Bahamas",
+      "status": "recordings-only-on-check",
+      "note": "Vyhľadávanie vrátilo staršie publikované záznamy, bez potvrdeného aktuálneho živého prenosu."
     }
   ]
 }
