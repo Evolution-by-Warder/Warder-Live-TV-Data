@@ -262,6 +262,34 @@
       "status": "live-decoded-browser",
       "url": "https://www.twitch.tv/capeeleuthera",
       "note": "Stránka označuje konkrétny kanál LIVE; obraz mal 1600 px a video sa prehrávalo. Existujúca voliteľná trasa Twitch vyžaduje StreamlinkProxy; neotestované na fyzickom prijímači."
+    },
+    {
+      "id": "sundowners-green-turtle",
+      "title": "Green Turtle Cay – Sundowners Bar",
+      "url": "https://www.meteoblue.com/en/weather/webcams/tilloo-cay_bahamas_3571303",
+      "status": "image-only",
+      "note": "Veterná webkamera Windy s oneskorenými snímkami; potvrdený samostatný live videostream chýba."
+    },
+    {
+      "id": "sandyport-caprice",
+      "title": "Sandyport – Caprice, Cable Beach",
+      "url": "https://www.youtube.com/watch?v=WbKg3VYq6_Q",
+      "status": "recording",
+      "note": "Publikovaný záznam pôvodného vysielania z roku 2022; aktuálne živé video nepotvrdené."
+    },
+    {
+      "id": "exuma-airport",
+      "title": "Letisko Exuma",
+      "url": "https://city-webcams.com/bahamas/exuma-international-airport",
+      "status": "unverified",
+      "note": "Rozcestník neukázal prehrateľný obraz a neidentifikuje pôvodného vysielateľa."
+    },
+    {
+      "id": "msc-explora-basseterre",
+      "title": "MSC Explora – lodný záber Basseterre",
+      "url": "https://www.opencctv.org/cameras/bahamas",
+      "status": "outside-scope",
+      "note": "Položka v bahamskom výpise ukazuje Basseterre v Svätom Krištofovi a Nevise; nie kamera z Bahám."
     }
   ]
 }
