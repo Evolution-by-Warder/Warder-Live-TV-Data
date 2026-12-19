@@ -194,6 +194,30 @@
         "category": "Prístavy",
         "provider": "Marine & Aerospace Systems"
       }
+    ],
+    [
+      "cam:warder:lt:palanga",
+      "Palanga – Basanavičiusova ulica",
+      "https://tiesiogiai.kameros.com/stream/cam5.m3u8",
+      {
+        "country": "Litva",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Lietuvos Kameros"
+      }
+    ],
+    [
+      "cam:warder:cy:limassol",
+      "Limassol – prístav",
+      "https://s25.ipcamlive.com/streams/19xsqwl3c57yu9nq1/stream.m3u8",
+      {
+        "country": "Cyprus",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "F&S Marinas"
+      }
     ]
   ]
 }
