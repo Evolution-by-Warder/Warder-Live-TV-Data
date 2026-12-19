@@ -290,6 +290,66 @@
         "category": "Mestá",
         "provider": "LietuvosKameros"
       }
+    ],
+    [
+      "cam:warder:fo:torshavn",
+      "Tórshavn – prístav",
+      "https://s5.ipcamlive.com/streams/05tn5lhkfwu7dxdq0/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:gjogv",
+      "Gjógv",
+      "https://s5.ipcamlive.com/streams/050lbb3zodhwgi5sk/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:gasadalur",
+      "Gásadalur",
+      "https://s27.ipcamlive.com/streams/1b1inzmhs9n5efghg/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:eidi",
+      "Eiði",
+      "https://s46.ipcamlive.com/streams/2ep4tgvrjzseuvqrk/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:klaksvik",
+      "Klaksvík – prístav",
+      "https://s46.ipcamlive.com/streams/2e8rjlvcenye3tliv/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Faroe Islands Live"
+      }
     ]
   ]
 }
