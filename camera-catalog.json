@@ -1536,6 +1536,66 @@
         "category": "Mestá",
         "provider": "Mauritius Telecom"
       }
+    ],
+    [
+      "cam:warder:cy:tsada",
+      "Tsada – panoráma pri Pafose",
+      "https://s29.ipcamlive.com/streams/1dmz9iihsvzcfbx0q/stream.m3u8",
+      {
+        "country": "Cyprus",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Kitas Weather"
+      }
+    ],
+    [
+      "cam:warder:cy:fasoula",
+      "Fasoula – panoráma obce",
+      "https://s44.ipcamlive.com/streams/2cnavgt3kjlvmp9rp/stream.m3u8",
+      {
+        "country": "Cyprus",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Kitas Weather"
+      }
+    ],
+    [
+      "cam:warder:cy:perapedi",
+      "Pera Pedi – horská obec",
+      "https://s168.ipcamlive.com/streams/a8jxengz5ycuiemxp/stream.m3u8",
+      {
+        "country": "Cyprus",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "Kitas Weather"
+      }
+    ],
+    [
+      "cam:warder:cy:pissouri",
+      "Pissouri – panoráma",
+      "https://s177.ipcamlive.com/streams/b1pzhhsfdn5u9paic/stream.m3u8",
+      {
+        "country": "Cyprus",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Kitas Weather"
+      }
+    ],
+    [
+      "cam:warder:cy:jubileetroodos",
+      "Troodos – výhľad z Jubilee Hotel",
+      "https://s154.ipcamlive.com/streams/9atqhy3ltpk7rpfxj/stream.m3u8",
+      {
+        "country": "Cyprus",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "Kitas Weather"
+      }
     ]
   ]
 }
