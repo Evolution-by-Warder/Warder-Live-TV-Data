@@ -1842,6 +1842,18 @@
         "category": "Pobrežie",
         "provider": "MyEarthCam"
       }
+    ],
+    [
+      "cam:warder:fj:lomani-island",
+      "Malolo Lailai – rezort Lomani Island",
+      "https://s72.ipcamlive.com/streams/48yvjwsaitohh81ce/stream.m3u8",
+      {
+        "country": "Fidži",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Lomani Island Resort"
+      }
     ]
   ]
 }
