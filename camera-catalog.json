@@ -218,6 +218,66 @@
         "category": "Prístavy",
         "provider": "F&S Marinas"
       }
+    ],
+    [
+      "cam:warder:ky:westin-east",
+      "Grand Cayman – Westin, východ",
+      "https://s81.ipcamlive.com/streams/51soioj2g5drqbhn6/stream.m3u8",
+      {
+        "country": "Kajmanie ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "IPCamLive"
+      }
+    ],
+    [
+      "cam:warder:ky:westin-west",
+      "Grand Cayman – Westin, západ",
+      "https://s40.ipcamlive.com/streams/282pkjizbs4cumk1g/stream.m3u8",
+      {
+        "country": "Kajmanie ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "IPCamLive"
+      }
+    ],
+    [
+      "cam:warder:ky:vog",
+      "Grand Cayman – Villas of the Galleon",
+      "https://s116.ipcamlive.com/streams/74nbjclvbkf3oz7mr/stream.m3u8",
+      {
+        "country": "Kajmanie ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "IPCamLive"
+      }
+    ],
+    [
+      "cam:warder:ky:coral-stone",
+      "Grand Cayman – Coral Stone Club",
+      "https://s40.ipcamlive.com/streams/28tzk79jssowdgkpz/stream.m3u8",
+      {
+        "country": "Kajmanie ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "IPCamLive"
+      }
+    ],
+    [
+      "cam:warder:bz:orchid-bay-1",
+      "Orchid Bay – pláž",
+      "https://s62.ipcamlive.com/streams/3e2yg7sjsxkz0ibed/stream.m3u8",
+      {
+        "country": "Belize",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "IPCamLive"
+      }
     ]
   ]
 }
