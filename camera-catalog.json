@@ -1134,6 +1134,102 @@
         "category": "Hory",
         "provider": "Via Kazbegi"
       }
+    ],
+    [
+      "cam:warder:im:douglas-bay",
+      "Douglas – panoráma zálivu",
+      "https://s21.ipcamlive.com/streams/15dcrt5jsdl7wiitc/stream.m3u8",
+      {
+        "country": "Ostrov Man",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Manx Radio"
+      }
+    ],
+    [
+      "cam:warder:im:sound-cafe",
+      "The Sound – pobrežie pri kaviarni",
+      "https://s172.ipcamlive.com/streams/acezklv6dfyaqno9v/stream.m3u8",
+      {
+        "country": "Ostrov Man",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Manx Radio"
+      }
+    ],
+    [
+      "cam:warder:im:tt-grandstand",
+      "Douglas – tribúna pretekov Isle of Man TT",
+      "https://s123.ipcamlive.com/streams/7bntwpt8hzjuevqoj/stream.m3u8",
+      {
+        "country": "Ostrov Man",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Manx Radio"
+      }
+    ],
+    [
+      "cam:warder:im:scarlett-point",
+      "Scarlett Point – pobrežie pri Castletowne",
+      "https://camsecure.uk/HLS/scarlettsequence.m3u8",
+      {
+        "country": "Ostrov Man",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Scarlett Point Tower"
+      }
+    ],
+    [
+      "cam:warder:im:wild-starling",
+      "Manx Wildlife Trust – búdka pre škorce",
+      "https://strooan2.com/hls/mwtstream02/index.m3u8",
+      {
+        "country": "Ostrov Man",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Zvieratá",
+        "provider": "Manx Wildlife Trust"
+      }
+    ],
+    [
+      "cam:warder:im:wild-tit",
+      "Manx Wildlife Trust – búdka pre sýkorky",
+      "https://strooan2.com/hls/mwtstream03/index.m3u8",
+      {
+        "country": "Ostrov Man",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Zvieratá",
+        "provider": "Manx Wildlife Trust"
+      }
+    ],
+    [
+      "cam:warder:im:wild-swallow",
+      "Manx Wildlife Trust – hniezdo lastovičiek",
+      "https://strooan2.com/hls/mwtstream04/index.m3u8",
+      {
+        "country": "Ostrov Man",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Zvieratá",
+        "provider": "Manx Wildlife Trust"
+      }
+    ],
+    [
+      "cam:warder:im:wild-feeding",
+      "Manx Wildlife Trust – kŕmidlo pre vtáky",
+      "https://strooan2.com/hls/mwtstream01/index.m3u8",
+      {
+        "country": "Ostrov Man",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Zvieratá",
+        "provider": "Manx Wildlife Trust"
+      }
     ]
   ]
 }
