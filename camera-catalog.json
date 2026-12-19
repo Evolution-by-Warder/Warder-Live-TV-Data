@@ -1074,6 +1074,66 @@
         "category": "Mestá",
         "provider": "Lietuvos Kameros"
       }
+    ],
+    [
+      "cam:warder:vg:saba-rock-underwater",
+      "Saba Rock – podvodná kamera pri móle",
+      "https://s116.ipcamlive.com/streams/74txz6hm1cl0wqwf2/stream.m3u8",
+      {
+        "country": "Britské Panenské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Saba Rock"
+      }
+    ],
+    [
+      "cam:warder:vg:saba-rock-north-sound",
+      "Saba Rock – kotvisko v zálive North Sound",
+      "https://s62.ipcamlive.com/streams/3egqrxt3pmkyjagmb/stream.m3u8",
+      {
+        "country": "Britské Panenské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Saba Rock"
+      }
+    ],
+    [
+      "cam:warder:je:st-helier-waterfront-east",
+      "St Helier – nábrežie, východný pohľad",
+      "https://s46.ipcamlive.com/streams/2egibppskmjcn57yw/stream.m3u8",
+      {
+        "country": "Normanské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Islands Insurance"
+      }
+    ],
+    [
+      "cam:warder:je:st-helier-waterfront-west",
+      "St Helier – nábrežie, západný pohľad",
+      "https://s27.ipcamlive.com/streams/1bt9ivejdtl8zhnes/stream.m3u8",
+      {
+        "country": "Normanské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Islands Insurance"
+      }
+    ],
+    [
+      "cam:warder:ge:kazbegi",
+      "Kazbegi – panoráma Kaukazu",
+      "https://live.viakazbegi.com/live/kazbegi/index.m3u8",
+      {
+        "country": "Gruzínsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "Via Kazbegi"
+      }
     ]
   ]
 }
