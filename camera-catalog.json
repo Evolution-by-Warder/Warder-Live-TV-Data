@@ -930,6 +930,102 @@
         "category": "Pláže",
         "provider": "Tortuga Surf Camp"
       }
+    ],
+    [
+      "cam:warder:ge:gudauri",
+      "Gudauri – Hotel Carpe Diem",
+      "https://s46.ipcamlive.com/streams/2ed4mqnty2kskq81b/stream.m3u8",
+      {
+        "country": "Gruzínsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Hotel Carpe Diem"
+      }
+    ],
+    [
+      "cam:warder:do:villa",
+      "Cabarete – pláž pri Villa Taina",
+      "https://s30.ipcamlive.com/streams/1ej0l5hkgx8axqnlq/stream.m3u8",
+      {
+        "country": "Dominikánska republika",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Villa Taina"
+      }
+    ],
+    [
+      "cam:warder:dk:karrebaeksminde",
+      "Karrebæksminde – prístav pri moste Græshoppen",
+      "https://s100.ipcamlive.com/streams/64zgvncm6wetcfpiu/stream.m3u8",
+      {
+        "country": "Dánsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Karrebæksminde Info"
+      }
+    ],
+    [
+      "cam:warder:dk:hou-1",
+      "Hou – prístav, pohľad 1",
+      "https://s175.ipcamlive.com/streams/afx18gbdjheh46yfs/stream.m3u8",
+      {
+        "country": "Dánsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Hou Havn"
+      }
+    ],
+    [
+      "cam:warder:dk:hou-2",
+      "Hou – prístav, pohľad 2",
+      "https://s175.ipcamlive.com/streams/af5dsbu9jim4fcrnq/stream.m3u8",
+      {
+        "country": "Dánsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Hou Havn"
+      }
+    ],
+    [
+      "cam:warder:dk:karrebaek-fjord",
+      "Karrebæksminde – pohľad na fjord",
+      "https://s1.ipcamlive.com/streams/01bqshaye3uin8ld7/stream.m3u8",
+      {
+        "country": "Dánsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Karrebæksminde Info"
+      }
+    ],
+    [
+      "cam:warder:dk:udbyhoj-approach",
+      "Udbyhøj – vjazd do prístavu",
+      "https://s154.ipcamlive.com/streams/9aisrz3q7yq6metym/stream.m3u8",
+      {
+        "country": "Dánsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Udbyhøj Lystbådehavn"
+      }
+    ],
+    [
+      "cam:warder:dk:udbyhoj-basin",
+      "Udbyhøj – jachtársky prístav",
+      "https://s148.ipcamlive.com/streams/94zg38aqoyxcvvw56/stream.m3u8",
+      {
+        "country": "Dánsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Udbyhøj Lystbådehavn"
+      }
     ]
   ]
 }
