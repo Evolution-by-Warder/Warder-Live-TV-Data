@@ -1026,6 +1026,30 @@
         "category": "Prístavy",
         "provider": "Udbyhøj Lystbådehavn"
       }
+    ],
+    [
+      "cam:warder:pf:faaa-airport",
+      "Tahiti – letisko Faa’a, pohľad 1",
+      "https://s81.ipcamlive.com/streams/51k9ugtt48nk5cfl2/stream.m3u8",
+      {
+        "country": "Francúzska Polynézia",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Letiská",
+        "provider": "Tahiti Airport Motel"
+      }
+    ],
+    [
+      "cam:warder:pf:faaa-airport-2",
+      "Tahiti – letisko Faa’a, pohľad 2",
+      "https://s60.ipcamlive.com/streams/3c6shzud1qktcudoo/stream.m3u8",
+      {
+        "country": "Francúzska Polynézia",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Letiská",
+        "provider": "Tahiti Airport Motel"
+      }
     ]
   ]
 }
