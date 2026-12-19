@@ -1050,6 +1050,30 @@
         "category": "Letiská",
         "provider": "Tahiti Airport Motel"
       }
+    ],
+    [
+      "cam:warder:lt:kaunas-panorama",
+      "Kaunas – panoráma mesta",
+      "https://st-a.lcdn.eu/eproma/o12.stream/Fplaylist.m3u8",
+      {
+        "country": "Litva",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Lietuvos Kameros"
+      }
+    ],
+    [
+      "cam:warder:lt:vilnius-radisson",
+      "Vilnius – panoráma mesta z hotela Radisson",
+      "https://tiesiogiai.kameros.com/stream/cam2.m3u8",
+      {
+        "country": "Litva",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Lietuvos Kameros"
+      }
     ]
   ]
 }
