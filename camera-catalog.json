@@ -641,6 +641,90 @@
         "provider": "Seven Stars Resort / HDOnTap",
         "camera_page": "https://hdontap.com/stream/158132/turks-and-caicos-seven-stars-resort-live-webcam/"
       }
+    ],
+    [
+      "cam:warder:mt:mgarr-terminal",
+      "Gozo – trajektový terminál Mġarr",
+      "https://s170.ipcamlive.com/streams/aakd2zdp3bjoolc4t/stream.m3u8",
+      {
+        "country": "Malta",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Gozo Channel"
+      }
+    ],
+    [
+      "cam:warder:mt:mgarr-shore-low",
+      "Gozo – Mġarr, dolná časť Shore Street",
+      "https://s64.ipcamlive.com/streams/40wgvruoqm7syndza/stream.m3u8",
+      {
+        "country": "Malta",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Gozo Channel"
+      }
+    ],
+    [
+      "cam:warder:mt:cirkewwa-terminal",
+      "Ċirkewwa – trajektový terminál",
+      "https://s169.ipcamlive.com/streams/a9ejht05yj68gcvfi/stream.m3u8",
+      {
+        "country": "Malta",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Gozo Channel"
+      }
+    ],
+    [
+      "cam:warder:mt:cirkewwa-side",
+      "Ċirkewwa – bočný pohľad na terminál",
+      "https://s167.ipcamlive.com/streams/a7logpykkcar96uyn/stream.m3u8",
+      {
+        "country": "Malta",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Gozo Channel"
+      }
+    ],
+    [
+      "cam:warder:mt:dwejra-bay",
+      "Gozo – panoráma z veže Dwejra",
+      "https://s24.ipcamlive.com/streams/18smvy50tpyhetzei/stream.m3u8",
+      {
+        "country": "Malta",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Visit Gozo"
+      }
+    ],
+    [
+      "cam:warder:mt:victoria-cittadella",
+      "Gozo – Victoria, otočná mestská kamera",
+      "https://s68.ipcamlive.com/streams/44nom1cff3lqj4uex/stream.m3u8",
+      {
+        "country": "Malta",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Visit Gozo"
+      }
+    ],
+    [
+      "cam:warder:bm:paget-marina",
+      "Paget – prístav Royal Hamilton",
+      "https://s35.ipcamlive.com/streams/23pne5qcifwwosuyj/stream.m3u8",
+      {
+        "country": "Bermudy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "RHADC"
+      }
     ]
   ]
 }
