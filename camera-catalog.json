@@ -350,6 +350,54 @@
         "category": "Prístavy",
         "provider": "Faroe Islands Live"
       }
+    ],
+    [
+      "cam:warder:aw:la-cabana-main",
+      "Eagle Beach – La Cabana, hlavný bazén",
+      "https://s90.ipcamlive.com/streams/5ac28evlvz6wjnocr/stream.m3u8",
+      {
+        "country": "Aruba",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "La Cabana"
+      }
+    ],
+    [
+      "cam:warder:aw:la-cabana-adult",
+      "Eagle Beach – La Cabana, bazén pre dospelých",
+      "https://s90.ipcamlive.com/streams/5a4js3gdozyubvx1j/stream.m3u8",
+      {
+        "country": "Aruba",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "La Cabana"
+      }
+    ],
+    [
+      "cam:warder:aw:la-cabana-family",
+      "Eagle Beach – La Cabana, rodinný bazén",
+      "https://s62.ipcamlive.com/streams/3enkr4e9zxjfyuuhe/stream.m3u8",
+      {
+        "country": "Aruba",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "La Cabana"
+      }
+    ],
+    [
+      "cam:warder:ky:beachcomber",
+      "Grand Cayman – Beachcomber",
+      "https://s141.ipcamlive.com/streams/8dkpqtstmnhlwdwg0/stream.m3u8",
+      {
+        "country": "Kajmanie ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "IPCamLive"
+      }
     ]
   ]
 }
