@@ -858,6 +858,78 @@
         "provider": "Calabash Cove Resort / WetMet",
         "camera_page": "https://api.wetmet.net/widgets/stream/frame.php?uid=9027cd185b1d755656e5aaed597da49c"
       }
+    ],
+    [
+      "cam:warder:cr:arenas",
+      "Manuel Antonio – pobrežie pri Arenas del Mar",
+      "https://s133.ipcamlive.com/streams/85jaqljaxros21k0p/stream.m3u8",
+      {
+        "country": "Kostarika",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Arenas del Mar"
+      }
+    ],
+    [
+      "cam:warder:cr:potrero",
+      "Playa Potrero – záliv",
+      "https://s178.ipcamlive.com/streams/b2koc9fhdnyva0aw3/stream.m3u8",
+      {
+        "country": "Kostarika",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Special Places of Costa Rica"
+      }
+    ],
+    [
+      "cam:warder:cr:flamingo",
+      "Playa Flamingo – pobrežie",
+      "https://s178.ipcamlive.com/streams/b2oqefldzpvjmy87s/stream.m3u8",
+      {
+        "country": "Kostarika",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Special Places of Costa Rica"
+      }
+    ],
+    [
+      "cam:warder:cr:jaco",
+      "Jacó – pláž pri Club del Mar",
+      "https://s62.ipcamlive.com/streams/3e4clkr5krua6edvb/stream.m3u8",
+      {
+        "country": "Kostarika",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Club del Mar"
+      }
+    ],
+    [
+      "cam:warder:cr:tortuga-1",
+      "Jacó – surfová pláž pri Tortuga Surf Camp",
+      "https://s40.ipcamlive.com/streams/28v74swkbq2cxffdr/stream.m3u8",
+      {
+        "country": "Kostarika",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Tortuga Surf Camp"
+      }
+    ],
+    [
+      "cam:warder:cr:tortuga-2",
+      "Herradura – záliv",
+      "https://s81.ipcamlive.com/streams/51esocy50g7184ulg/stream.m3u8",
+      {
+        "country": "Kostarika",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Tortuga Surf Camp"
+      }
     ]
   ]
 }
