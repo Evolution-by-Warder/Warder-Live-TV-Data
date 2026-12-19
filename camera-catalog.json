@@ -398,6 +398,151 @@
         "category": "Pláže",
         "provider": "IPCamLive"
       }
+    ],
+    [
+      "cam:warder:is:oddeyrarbryggja-yfirlit",
+      "Akureyri – výletné mólo Oddeyri",
+      "https://myndavelar.port.is/oddeyrarbryggja-yfirlit/index.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Port of Akureyri"
+      }
+    ],
+    [
+      "cam:warder:is:torfunef",
+      "Akureyri – mólo Torfunef",
+      "https://myndavelar.port.is/torfunef/index.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Port of Akureyri"
+      }
+    ],
+    [
+      "cam:warder:is:vesturbakki-austur",
+      "Akureyri – rybársky prístav",
+      "https://myndavelar.port.is/vesturbakki-austur/index.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Port of Akureyri"
+      }
+    ],
+    [
+      "cam:warder:is:londunarkantur",
+      "Akureyri – rybárske vykladacie mólo",
+      "https://myndavelar.port.is/londunarkantur/index.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Port of Akureyri"
+      }
+    ],
+    [
+      "cam:warder:is:krossanes",
+      "Akureyri – prístav Krossanes",
+      "https://myndavelar.port.is/krossanes/index.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Port of Akureyri"
+      }
+    ],
+    [
+      "cam:warder:is:flotbryggja0",
+      "Akureyri – plávajúce mólo",
+      "https://myndavelar.port.is/flotbryggja0/index.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Port of Akureyri"
+      }
+    ],
+    [
+      "cam:warder:is:svalbardseyri",
+      "Svalbarðseyri – prístav",
+      "https://myndavelar.port.is/svalbardseyri/index.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Port of Akureyri"
+      }
+    ],
+    [
+      "cam:warder:is:hjalteyri1",
+      "Hjalteyri – prístav",
+      "https://myndavelar.port.is/hjalteyri1/index.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Port of Akureyri"
+      }
+    ],
+    [
+      "cam:warder:is:grenivik",
+      "Grenivík – prístav",
+      "https://myndavelar.port.is/grenivik/index.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Port of Akureyri"
+      }
+    ],
+    [
+      "cam:warder:is:hrisey1",
+      "Hrísey – prístav",
+      "https://myndavelar.port.is/hrisey1/index.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Port of Akureyri"
+      }
+    ],
+    [
+      "cam:warder:gi:meteogib",
+      "Gibraltar – výhľad z World Trade Center",
+      "https://camsecure.uk/HLS/meteozz.m3u8",
+      {
+        "country": "Gibraltar",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "MeteoGib"
+      }
+    ],
+    [
+      "cam:warder:je:st-ouens",
+      "Jersey – záliv St Ouen",
+      null,
+      {
+        "country": "Normanské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Visit Jersey / HDOnTap",
+        "camera_page": "https://hdontap.com/stream/216480/st-ouens-bay-jersey-island-live-webcam/"
+      }
     ]
   ]
 }
