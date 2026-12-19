@@ -725,6 +725,139 @@
         "category": "Prístavy",
         "provider": "RHADC"
       }
+    ],
+    [
+      "cam:warder:kg:ala-archa",
+      "Národný park Ala-Archa",
+      "https://webcam.elcat.kg/AlaArchaPark/index.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "KG Camera / ElCat"
+      }
+    ],
+    [
+      "cam:warder:kg:balykchy",
+      "Balykchy – mesto pri jazere Issyk-Kul",
+      "https://webcam.elcat.kg/Balykchi/index.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "KG Camera / ElCat"
+      }
+    ],
+    [
+      "cam:warder:kg:cholpon-ata",
+      "Čolpon-Ata – centrum",
+      "https://webcam.elcat.kg/Cholpon-Ata_Center_07_03_2022/index.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "KG Camera / ElCat"
+      }
+    ],
+    [
+      "cam:warder:kg:jalal-abad-administration",
+      "Manas (Džalal-Abad) – sídlo správy",
+      "https://webcam.elcat.kg/Jalalbad_Administration/index.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "KG Camera / ElCat"
+      }
+    ],
+    [
+      "cam:warder:kg:karven-issyk-kul",
+      "Issyk-Kul – rekreačné stredisko KarVen",
+      "https://webcam.elcat.kg/KarVen_4_Seasons/index.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Jazerá",
+        "provider": "KG Camera / ElCat"
+      }
+    ],
+    [
+      "cam:warder:kg:karakol-ski",
+      "Karakol – lyžiarska zjazdovka",
+      "https://webcam.elcat.kg/Karakol_LyzhBaza_cam1/index.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "KG Camera / ElCat"
+      }
+    ],
+    [
+      "cam:warder:kg:too-ashuu-south",
+      "Too-Ašuu – južný portál tunela",
+      "https://webcam.elcat.kg/Too-Ashu_Tunnel_South_25_11_2019/index.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "KG Camera / ElCat"
+      }
+    ],
+    [
+      "cam:warder:kg:uzgen",
+      "Uzgen – mestský záber",
+      "https://webcam.elcat.kg/Uzgen/index.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "KG Camera / ElCat"
+      }
+    ],
+    [
+      "cam:warder:kg:suluktu",
+      "Suluktu – mestský záber",
+      "https://webcam.elcat.kg/sulukta/index.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "KG Camera / ElCat"
+      }
+    ],
+    [
+      "cam:warder:bz:orchid-bay-pier",
+      "Orchid Bay – južný pohľad na pobrežie",
+      "https://s62.ipcamlive.com/streams/3erlbctohdn21s04m/stream.m3u8",
+      {
+        "country": "Belize",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Orchid Bay Resort"
+      }
+    ],
+    [
+      "cam:warder:lc:calabash",
+      "Calabash Cove – výhľad na Karibské more",
+      null,
+      {
+        "country": "Svätá Lucia",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Calabash Cove Resort / WetMet",
+        "camera_page": "https://api.wetmet.net/widgets/stream/frame.php?uid=9027cd185b1d755656e5aaed597da49c"
+      }
     ]
   ]
 }
