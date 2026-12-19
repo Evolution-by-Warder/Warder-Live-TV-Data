@@ -1596,6 +1596,108 @@
         "category": "Hory",
         "provider": "Kitas Weather"
       }
+    ],
+    [
+      "cam:warder:es:orzola",
+      "Lanzarote – prístav Órzola",
+      "https://s169.ipcamlive.com/streams/a9nauoz2pzijqc31o/stream.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:es:garita",
+      "Lanzarote – Playa de la Garita",
+      "https://s169.ipcamlive.com/streams/a9ftyusq4367zp2ta/stream.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:es:haria",
+      "Lanzarote – vyhliadka Mirador de Haría",
+      "https://s166.ipcamlive.com/streams/a6cgh9t35iijy2dol/stream.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:es:agaete",
+      "Gran Canaria – prístav Puerto de las Nieves",
+      null,
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "WhatsUpCams",
+        "media_sources": [
+          [
+            "hls",
+            "https://camserver.agaete.net:8443/agaetepuerto/agaetepuerto/index.m3u8"
+          ]
+        ]
+      }
+    ],
+    [
+      "cam:warder:es:amadores",
+      "Gran Canaria – pláž Amadores",
+      "https://camserver2.in2thebeach.es/streams/playa_de_amadores/index.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "in2theBeach"
+      }
+    ],
+    [
+      "cam:warder:es:hombre",
+      "Gran Canaria – Playa del Hombre",
+      "https://camserver2.in2thebeach.es/streams/playadelhombre1/index.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "in2theBeach"
+      }
+    ],
+    [
+      "cam:warder:es:dunas",
+      "Gran Canaria – duny Maspalomas a Playa del Inglés",
+      "https://camserver2.in2thebeach.es/streams/dunas-de-maspalomas-y-playa-del-ingles/index.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "in2theBeach"
+      }
+    ],
+    [
+      "cam:warder:es:telde-garita",
+      "Gran Canaria – Playa de la Garita pri Telde",
+      "https://camserver1.in2thebeach.es/streams/playa_de_la_garita_telde/index.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "in2theBeach"
+      }
     ]
   ]
 }
