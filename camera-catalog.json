@@ -1698,6 +1698,138 @@
         "category": "Pláže",
         "provider": "in2theBeach"
       }
+    ],
+    [
+      "cam:warder:sk:zk-192-malino-brdo-vleky",
+      "Malinô Brdo – vleky",
+      "https://stream.profi-net.sk/mb/MALINO6.stream/playlist.m3u8",
+      {
+        "country": "Slovensko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Živé kamery / Profi-net"
+      }
+    ],
+    [
+      "cam:warder:sk:zk-306-malino-brdo-vlek",
+      "Malinô Brdo – vlek",
+      "https://stream2.profi-net.sk/mb/MALINO7.stream/playlist.m3u8",
+      {
+        "country": "Slovensko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Živé kamery / Profi-net"
+      }
+    ],
+    [
+      "cam:warder:sk:zk-363-malino-brdo",
+      "Malinô Brdo – zjazdovka, pohľad 1",
+      "https://stream2.profi-net.sk/mb/MALINO_STLP1.stream/playlist.m3u8",
+      {
+        "country": "Slovensko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Živé kamery / Profi-net"
+      }
+    ],
+    [
+      "cam:warder:sk:zk-364-malino-brdo",
+      "Malinô Brdo – zjazdovka, pohľad 2",
+      "https://stream2.profi-net.sk/mb/MALINO_STLP2.stream/playlist.m3u8",
+      {
+        "country": "Slovensko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Živé kamery / Profi-net"
+      }
+    ],
+    [
+      "cam:warder:es:in2-balcon-de-zamora",
+      "Gran Canaria – vyhliadka Balcón de Zamora, Valleseco",
+      "https://camserver2.in2thebeach.es/streams/Balcon_de_Zamora-Valleseco/index.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "in2theBeach"
+      }
+    ],
+    [
+      "cam:warder:es:in2-playa-de-arena-de-san-felipe-vagabundo",
+      "Gran Canaria – pláž San Felipe, El Vagabundo",
+      "https://camserver2.in2thebeach.es/streams/playa_de_arena-playa_vagabundo/index.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "in2theBeach"
+      }
+    ],
+    [
+      "cam:warder:es:in2-playa-de-el-puertillo",
+      "Gran Canaria – El Puertillo a prírodné bazény Los Charcones",
+      "https://camserver2.in2thebeach.es/streams/loscharcones1/index.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "in2theBeach"
+      }
+    ],
+    [
+      "cam:warder:es:in2-playa-de-las-canteras-la-barra",
+      "Gran Canaria – pláž Las Canteras, La Barra",
+      "https://camserver2.in2thebeach.es/streams/playa-las-canteras_las-palmas/index.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "in2theBeach"
+      }
+    ],
+    [
+      "cam:warder:es:in2-playa-del-ingles-izquierda",
+      "Gran Canaria – Playa del Inglés, surfový pohľad",
+      "https://in2thebeach.es/streams/mozart1/index.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "in2theBeach"
+      }
+    ],
+    [
+      "cam:warder:es:in2-el-pajar-santa-agueda-arguineguin",
+      "Gran Canaria – El Pajar, záliv Santa Águeda",
+      "https://camserver1.in2thebeach.es/streams/el-pajar-santa-agueda/index.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "in2theBeach"
+      }
+    ],
+    [
+      "cam:warder:es:in2-playa-de-las-americas",
+      "Tenerife – Playa de las Américas",
+      "https://camserver2.in2thebeach.es/streams/playa_de_las_americas_tenerife/index.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "in2theBeach"
+      }
     ]
   ]
 }
