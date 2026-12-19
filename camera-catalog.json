@@ -1830,6 +1830,18 @@
         "category": "Pláže",
         "provider": "in2theBeach"
       }
+    ],
+    [
+      "cam:warder:bm:pembroke-seaair",
+      "Pembroke – pobrežie",
+      "https://video1.earthcam.com/myearthcam/1d03c6cbec82bc481a087fb3d71f3799.flv/playlist.m3u8",
+      {
+        "country": "Bermudy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "MyEarthCam"
+      }
     ]
   ]
 }
