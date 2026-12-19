@@ -1,9 +1,199 @@
 {
   "schema": 1,
   "rows": [
-    ["cam:warder:bs:hope-town-harbour","Hope Town – prístav a maják","https://htsc-mini-s.tail346808.ts.net/camera/index.m3u8",{"country":"Bahamy","camera":true,"badge":"CAM","category":"Prístavy","provider":"Hope Town Sailing Club"}],
-    ["cam:warder:bs:bimini-radio-beach","Bimini – Radio Beach","https://cam.northbiminibnb.com/hls/bimini/index.m3u8",{"country":"Bahamy","camera":true,"badge":"CAM","category":"Pláže","provider":"Blue Tulip Cottage"}],
-    ["cam:warder:bs:squires-estate","Governor’s Harbour – Squires Estate",null,{"country":"Bahamy","camera":true,"badge":"CAM","category":"Prístavy","provider":"Squires Estate","camera_page":"https://api.wetmet.net/widgets/stream/frame.php?uid=6da9a5e49706edddf31814e58670654c"}],
-    ["cam:warder:bs:baha-mar-cable-beach","Nassau – Baha Mar, Cable Beach",null,{"country":"Bahamy","camera":true,"badge":"CAM","category":"Pláže","provider":"Baha Mar / HDOnTap","camera_page":"https://hdontap.com/stream/541510/baha-mar-nassau-bahamas-live-webcam/"}]
+    [
+      "cam:warder:bs:hope-town-harbour",
+      "Hope Town – prístav a maják",
+      "https://htsc-mini-s.tail346808.ts.net/camera/index.m3u8",
+      {
+        "country": "Bahamy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Hope Town Sailing Club"
+      }
+    ],
+    [
+      "cam:warder:bs:bimini-radio-beach",
+      "Bimini – Radio Beach",
+      "https://cam.northbiminibnb.com/hls/bimini/index.m3u8",
+      {
+        "country": "Bahamy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Blue Tulip Cottage"
+      }
+    ],
+    [
+      "cam:warder:bs:squires-estate",
+      "Governor’s Harbour – Squires Estate",
+      null,
+      {
+        "country": "Bahamy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Squires Estate",
+        "camera_page": "https://api.wetmet.net/widgets/stream/frame.php?uid=6da9a5e49706edddf31814e58670654c"
+      }
+    ],
+    [
+      "cam:warder:bs:baha-mar-cable-beach",
+      "Nassau – Baha Mar, Cable Beach",
+      null,
+      {
+        "country": "Bahamy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Baha Mar / HDOnTap",
+        "camera_page": "https://hdontap.com/stream/541510/baha-mar-nassau-bahamas-live-webcam/"
+      }
+    ],
+    [
+      "cam:warder:lu:a3",
+      "Luxembursko – diaľnica A3",
+      "https://live-edge.rtl.lu/cita/cita_a3/playlist.m3u8",
+      {
+        "country": "Luxembursko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "CITA / RTL"
+      }
+    ],
+    [
+      "cam:warder:lu:a4",
+      "Luxembursko – diaľnica A4",
+      "https://live-edge.rtl.lu/cita/cita_a4/playlist.m3u8",
+      {
+        "country": "Luxembursko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "CITA / RTL"
+      }
+    ],
+    [
+      "cam:warder:lu:a6",
+      "Luxembursko – diaľnica A6",
+      "https://live-edge.rtl.lu/cita/cita_a6/playlist.m3u8",
+      {
+        "country": "Luxembursko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "CITA / RTL"
+      }
+    ],
+    [
+      "cam:warder:lu:a7",
+      "Luxembursko – diaľnica A7",
+      "https://live-edge.rtl.lu/cita/cita_a7/playlist.m3u8",
+      {
+        "country": "Luxembursko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "CITA / RTL"
+      }
+    ],
+    [
+      "cam:warder:lu:a13",
+      "Luxembursko – diaľnica A13",
+      "https://live-edge.rtl.lu/cita/cita_a13/playlist.m3u8",
+      {
+        "country": "Luxembursko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "CITA / RTL"
+      }
+    ],
+    [
+      "cam:warder:bg:yazovira",
+      "Pamporovo – Yazovira",
+      "https://webcams.pamporovo.me/memfs/3dda20f8-b99f-4c6f-b923-7cac703f6f89.m3u8",
+      {
+        "country": "Bulharsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Pamporovo"
+      }
+    ],
+    [
+      "cam:warder:bg:snejanka",
+      "Pamporovo – Snejanka",
+      "https://webcams.pamporovo.me/memfs/e3b8e6e7-406a-4b68-ac23-5cd82fc6437b.m3u8",
+      {
+        "country": "Bulharsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Pamporovo"
+      }
+    ],
+    [
+      "cam:warder:bg:studenec",
+      "Pamporovo – Studenec",
+      "https://webcams.pamporovo.me/memfs/54d2de25-1031-438f-9088-ea70df4702a1.m3u8",
+      {
+        "country": "Bulharsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Pamporovo"
+      }
+    ],
+    [
+      "cam:warder:bg:kulata",
+      "Pamporovo – Kulata",
+      "https://webcams.pamporovo.me/memfs/ac658406-7fe0-4942-a9de-45ad100d2699.m3u8",
+      {
+        "country": "Bulharsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Pamporovo"
+      }
+    ],
+    [
+      "cam:warder:bg:dvata",
+      "Pamporovo – Dvata Mosta",
+      "https://webcams.pamporovo.me/memfs/a0464d9d-e2cd-42c2-91ee-4848f4ff9204.m3u8",
+      {
+        "country": "Bulharsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Pamporovo"
+      }
+    ],
+    [
+      "cam:warder:bg:mechi",
+      "Mechi Chal – Chepelare",
+      "https://webcams.pamporovo.me/memfs/f2e1a70c-fc32-4e4c-ac6b-a972882efc8d.m3u8",
+      {
+        "country": "Bulharsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Pamporovo"
+      }
+    ],
+    [
+      "cam:warder:bm:hamilton",
+      "Hamilton – Seon Place",
+      "https://s32.ipcamlive.com/streams/20xmotww9eyvicf0v/stream.m3u8",
+      {
+        "country": "Bermudy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Marine & Aerospace Systems"
+      }
+    ]
   ]
 }
