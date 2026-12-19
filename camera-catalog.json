@@ -1356,6 +1356,186 @@
           ]
         ]
       }
+    ],
+    [
+      "cam:warder:mu:caudan-north",
+      "Port Louis – Caudan, severný pohľad",
+      "https://stream.myt.mu/rh/prod/CAUDAN_NORTH.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Mauritius Telecom"
+      }
+    ],
+    [
+      "cam:warder:mu:caudan-south",
+      "Port Louis – Caudan, južný pohľad",
+      "https://stream.myt.mu/prod/CAUDAN_SOUTH.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Mauritius Telecom"
+      }
+    ],
+    [
+      "cam:warder:mu:place-darmes",
+      "Port Louis – námestie Place d’Armes",
+      "https://stream.myt.mu/prod/PLACE_DARMES.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Mauritius Telecom"
+      }
+    ],
+    [
+      "cam:warder:ee:heltermaa-pristup",
+      "Heltermaa – príjazd k trajektu",
+      "https://s122.ipcamlive.com/streams/7aunlaztvjprebrh1/stream.m3u8",
+      {
+        "country": "Estónsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Saarte Liinid"
+      }
+    ],
+    [
+      "cam:warder:cy:prastio",
+      "Prastio (Aydınköy) – panoráma obce",
+      "https://s91.ipcamlive.com/streams/5bxqs61wykt3urxrm/stream.m3u8",
+      {
+        "country": "Cyprus",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "IPCamLive"
+      }
+    ],
+    [
+      "cam:warder:ee:heltermaa-0",
+      "Heltermaa – prístav, pohľad 1",
+      "https://s75.ipcamlive.com/streams/4bjwtnstcuxlrbsaa/stream.m3u8",
+      {
+        "country": "Estónsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Saarte Liinid"
+      }
+    ],
+    [
+      "cam:warder:ee:kuivastu-0",
+      "Kuivastu – prístav, pohľad 1",
+      "https://s27.ipcamlive.com/streams/1bvotgjal4owm6il7/stream.m3u8",
+      {
+        "country": "Estónsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Saarte Liinid"
+      }
+    ],
+    [
+      "cam:warder:ee:kuivastu-1",
+      "Kuivastu – prístav, pohľad 2",
+      "https://s173.ipcamlive.com/streams/ad9y7jeumq1abvriz/stream.m3u8",
+      {
+        "country": "Estónsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Saarte Liinid"
+      }
+    ],
+    [
+      "cam:warder:ee:rohukula-0",
+      "Rohuküla – prístav, pohľad 1",
+      "https://s5.ipcamlive.com/streams/05vrhm3mndupskcdl/stream.m3u8",
+      {
+        "country": "Estónsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Saarte Liinid"
+      }
+    ],
+    [
+      "cam:warder:ee:rohukula-1",
+      "Rohuküla – prístav, pohľad 2",
+      "https://s75.ipcamlive.com/streams/4bzj2khgqpqv8mizp/stream.m3u8",
+      {
+        "country": "Estónsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Saarte Liinid"
+      }
+    ],
+    [
+      "cam:warder:ee:ruhnu-0",
+      "Ruhnu – prístav Ringsu – živý pohľad",
+      "https://s75.ipcamlive.com/streams/4bvon1iz2a4qgkwpm/stream.m3u8",
+      {
+        "country": "Estónsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Saarte Liinid"
+      }
+    ],
+    [
+      "cam:warder:ee:sviby-0",
+      "Sviby – prístav",
+      "https://s75.ipcamlive.com/streams/4b6ksriwubt3h4pl0/stream.m3u8",
+      {
+        "country": "Estónsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Saarte Liinid"
+      }
+    ],
+    [
+      "cam:warder:ee:virtsu-0",
+      "Virtsu – prístav, pohľad 1",
+      "https://s27.ipcamlive.com/streams/1bkqxkcelz6ywsp4n/stream.m3u8",
+      {
+        "country": "Estónsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Saarte Liinid"
+      }
+    ],
+    [
+      "cam:warder:ee:virtsu-1",
+      "Virtsu – prístav, pohľad 2",
+      "https://s173.ipcamlive.com/streams/ad0masorp5xif7chq/stream.m3u8",
+      {
+        "country": "Estónsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Saarte Liinid"
+      }
+    ],
+    [
+      "cam:warder:mu:la-chaussee",
+      "Port Louis – ulica La Chaussée",
+      "https://stream.myt.mu/prod/LA_CHAUSSEE_STREET.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Mauritius Telecom"
+      }
     ]
   ]
 }
