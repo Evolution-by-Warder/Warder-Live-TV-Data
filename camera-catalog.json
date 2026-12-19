@@ -543,6 +543,104 @@
         "provider": "Visit Jersey / HDOnTap",
         "camera_page": "https://hdontap.com/stream/216480/st-ouens-bay-jersey-island-live-webcam/"
       }
+    ],
+    [
+      "cam:warder:je:st-aubins",
+      "Jersey – záliv St Aubin",
+      "https://s27.ipcamlive.com/streams/1bscpgtknmaiq40ud/stream.m3u8",
+      {
+        "country": "Normanské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Visit Jersey"
+      }
+    ],
+    [
+      "cam:warder:au:batemans-bay",
+      "Batemans Bay – ústie rieky Clyde",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/batemansbaycamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:bermagui",
+      "Bermagui – vjazd do prístavu",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/bermaguicamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:camden-haven",
+      "Camden Haven – ústie rieky",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/camdencamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:forster",
+      "Forster – vjazd do ústia jazera Wallis",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/forstercamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:swansea",
+      "Swansea – vjazd do jazera Macquarie",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/swanseacamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:tc:north-shore",
+      "Providenciales – North Shore",
+      null,
+      {
+        "country": "Turks a Caicos",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Beach Enclave / HDOnTap",
+        "camera_page": "https://hdontap.com/stream/274421/turks-and-caicos-north-shore-live-webcam/"
+      }
+    ],
+    [
+      "cam:warder:tc:seven-stars",
+      "Providenciales – pláž pri Seven Stars",
+      null,
+      {
+        "country": "Turks a Caicos",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Seven Stars Resort / HDOnTap",
+        "camera_page": "https://hdontap.com/stream/158132/turks-and-caicos-seven-stars-resort-live-webcam/"
+      }
     ]
   ]
 }
