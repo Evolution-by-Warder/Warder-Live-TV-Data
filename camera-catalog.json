@@ -1254,6 +1254,108 @@
         "category": "Pobrežie",
         "provider": "Webcam Cabo Verde"
       }
+    ],
+    [
+      "cam:warder:tt:maracas-beach",
+      "Maracas Bay – pláž na severe Trinidadu",
+      "https://video1.earthcam.com/myearthcam/1ff45fdb234d79b96ce78e363fcfed3f.flv/playlist.m3u8",
+      {
+        "country": "Trinidad a Tobago",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Uncle Sam / MyEarthCam"
+      }
+    ],
+    [
+      "cam:warder:tt:mt-irvine-beach",
+      "Tobago – Mount Irvine, pláž a kotvisko",
+      null,
+      {
+        "country": "Trinidad a Tobago",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "TrafficTT",
+        "media_sources": [
+          [
+            "hls",
+            "https://cams1.csn-tt.com:31333/live/mtirvine-boats.stream/playlist.m3u8"
+          ]
+        ]
+      }
+    ],
+    [
+      "cam:warder:tt:mt-irvine-surf",
+      "Tobago – Mount Irvine, surferská pláž",
+      null,
+      {
+        "country": "Trinidad a Tobago",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "TrafficTT",
+        "media_sources": [
+          [
+            "hls",
+            "https://cams1.csn-tt.com:31333/live/mtirvine-surf.stream/playlist.m3u8"
+          ]
+        ]
+      }
+    ],
+    [
+      "cam:warder:tt:castara",
+      "Tobago – záliv Castara",
+      null,
+      {
+        "country": "Trinidad a Tobago",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "TrafficTT",
+        "media_sources": [
+          [
+            "hls",
+            "https://cams1.csn-tt.com:31333/live/tab_castara.stream/playlist.m3u8"
+          ]
+        ]
+      }
+    ],
+    [
+      "cam:warder:tt:parlatuvier",
+      "Tobago – rybársky záliv Parlatuvier",
+      null,
+      {
+        "country": "Trinidad a Tobago",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "TrafficTT",
+        "media_sources": [
+          [
+            "hls",
+            "https://cams1.csn-tt.com:31333/live/tab_parlatuvier.stream/playlist.m3u8"
+          ]
+        ]
+      }
+    ],
+    [
+      "cam:warder:tt:roxborough",
+      "Tobago – rieka pri Roxborough",
+      null,
+      {
+        "country": "Trinidad a Tobago",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Rieky",
+        "provider": "TrafficTT",
+        "media_sources": [
+          [
+            "hls",
+            "https://cams1.csn-tt.com:31333/live/tab_rox.stream/playlist.m3u8"
+          ]
+        ]
+      }
     ]
   ]
 }
