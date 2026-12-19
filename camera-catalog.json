@@ -278,6 +278,18 @@
         "category": "Pláže",
         "provider": "IPCamLive"
       }
+    ],
+    [
+      "cam:warder:lt:birstonas",
+      "Birštonas – Kneippova záhrada",
+      "https://tiesiogiai.kameros.com/stream/cam3.m3u8",
+      {
+        "country": "Litva",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "LietuvosKameros"
+      }
     ]
   ]
 }
