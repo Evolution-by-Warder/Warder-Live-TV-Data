@@ -2238,6 +2238,102 @@
         "category": "Lyžovanie",
         "provider": "Ski Kraljica / Visit Kupres"
       }
+    ],
+    [
+      "cam:warder:ba:busovacka-planina",
+      "Busovačka planina – zjazdovka",
+      "https://vlasic.off.ba/show/mici.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "SKI Centri SBK/KSB"
+      }
+    ],
+    [
+      "cam:warder:ba:pridolci",
+      "Pridolci – horské stredisko",
+      "https://vlasic.off.ba/show/pridolci.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "SKI Centri SBK/KSB"
+      }
+    ],
+    [
+      "cam:warder:ba:rostovo-staza",
+      "Rostovo – svah",
+      "https://vlasic.off.ba/show/rostovo.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "SKI Centri SBK/KSB"
+      }
+    ],
+    [
+      "cam:warder:ba:rostovo-panorama",
+      "Rostovo – panoráma údolia",
+      "https://vlasic.off.ba/show/rostovop.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "SKI Centri SBK/KSB"
+      }
+    ],
+    [
+      "cam:warder:ba:brusnica",
+      "Brusnica – horské stredisko",
+      "https://vlasic.off.ba/show/brusnica.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "SKI Centri SBK/KSB"
+      }
+    ],
+    [
+      "cam:warder:ba:vlasic-hotel-sunce",
+      "Vlašić – panoráma z Hotela Sunce",
+      "https://vlasic.off.ba/show/sunce.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "SKI Centri SBK/KSB"
+      }
+    ],
+    [
+      "cam:warder:ba:blidinje-risovac",
+      "Blidinje – lyžiarske stredisko Risovac",
+      "https://s104.ipcamlive.com/streams/68bemiiyjyodhlcnu/stream.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Blidinje.NET"
+      }
+    ],
+    [
+      "cam:warder:ba:blidinje-cvrsnica-plocno",
+      "Čvrsnica – vrchol Pločno",
+      "https://s91.ipcamlive.com/streams/5bo3xlq1gtbjg5ipr/stream.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "Blidinje.NET"
+      }
     ]
   ]
 }
