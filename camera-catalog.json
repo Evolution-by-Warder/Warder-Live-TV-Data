@@ -2970,6 +2970,66 @@
         "category": "Príroda",
         "provider": "Kukaj.sk"
       }
+    ],
+    [
+      "cam:warder:hr:tkon-kalvarija",
+      "Tkon – vyhliadka Kalvarija na Pašmanský kanál",
+      "https://cdn-006.whatsupcams.com/hls/hr_tkon05.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:tkon-village-marina",
+      "Tkon – obecné nábrežie a marina",
+      "https://cdn-005.whatsupcams.com/hls/hr_tkon06.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:drvenik-marina",
+      "Drvenik – marina",
+      "https://cdn-003.whatsupcams.com/hls/hr_drvenik02.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:zagreb-dubrovnik-square",
+      "Záhreb – námestie bana Jelačića od hotela Dubrovnik",
+      "https://cdn-007.whatsupcams.com/hls/hr_zagreb7.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:is:sudavik",
+      "Súðavík – panoráma",
+      "https://bang.snerpa.is/live/live/sudavik1.stream/playlist.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Snerpa"
+      }
     ]
   ]
 }
