@@ -2706,6 +2706,126 @@
         "category": "Lyžovanie",
         "provider": "WhatsUpCams"
       }
+    ],
+    [
+      "cam:warder:ro:costinesti-evanghelia",
+      "Costinești – vrak lode Evanghelia",
+      "https://w1.webcamromania.ro/ctepavacostinesti/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:vama-veche",
+      "Vama Veche – pláž",
+      "https://w2.webcamromania.ro/vama_veche/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:mangalia-port",
+      "Mangalia – turistický prístav",
+      "https://w4.webcamromania.ro/orasulmangalia/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:is:alvidra-vestur",
+      "Dýrafjörður – Alviðra, pohľad na západ",
+      "https://bang.snerpa.is/live/live/alvidra1.stream/playlist.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Snerpa"
+      }
+    ],
+    [
+      "cam:warder:is:graenigardur-vestur",
+      "Grænigarður – pohľad na západ",
+      "https://bang.snerpa.is/live/live/steinidjan2.stream/playlist.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Snerpa"
+      }
+    ],
+    [
+      "cam:warder:si:solkan-soca",
+      "Solkan – rieka Soča pri kajakárskom centre",
+      "https://cdn-005.whatsupcams.com/hls/si_solkankajak.m3u8",
+      {
+        "country": "Slovinsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:novi-vinodolski-main",
+      "Novi Vinodolski – ulica Hrvatskih branitelja",
+      "https://cdn-002.whatsupcams.com/hls/hr_novivinodolski1.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:rijeka-trsat",
+      "Rijeka – pútnické miesto Trsat",
+      "https://cdn-001.whatsupcams.com/hls/hr_trsat01.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:lumbarda-prvi-zal",
+      "Lumbarda – pláž Prvi Žal",
+      "https://cdn-005.whatsupcams.com/hls/hr_lumbarda01.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:valbiska-ferry",
+      "Krk – trajektový prístav Valbiska",
+      "https://cdn-008.whatsupcams.com/hls/hr_valbiska01.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "WhatsUpCams"
+      }
     ]
   ]
 }
