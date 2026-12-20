@@ -2490,6 +2490,78 @@
         "category": "Mestá",
         "provider": "GjirafaVideo"
       }
+    ],
+    [
+      "cam:warder:hr:nasice-centrum",
+      "Našice – centrum",
+      "https://cdn-007.whatsupcams.com/hls/hr_nasice01.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:pula-arena",
+      "Pula – rímsky amfiteáter",
+      "https://cdn-007.whatsupcams.com/hls/hr_pula03.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pamiatky",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:zadar-mestsky-most",
+      "Zadar – mestský most",
+      "https://cdn-007.whatsupcams.com/hls/hr_zadar2.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:is:sudureyri-klofningur-1",
+      "Suðureyri – Klofningur, pohľad 1",
+      "https://bang.snerpa.is/live/live/klofningur1.stream/playlist.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Snerpa"
+      }
+    ],
+    [
+      "cam:warder:is:sudureyri-klofningur-2",
+      "Suðureyri – Klofningur, pohľad 2",
+      "https://bang.snerpa.is/live/live/klofningur2.stream/playlist.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Snerpa"
+      }
+    ],
+    [
+      "cam:warder:in:new-delhi-aqi",
+      "New Delhi – mestská panoráma AQI",
+      "https://stream.aqi.in/live/0388000200061280d3b9.m3u8",
+      {
+        "country": "India",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "AQI.in"
+      }
     ]
   ]
 }
