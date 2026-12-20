@@ -2058,6 +2058,102 @@
         "category": "Prístavy",
         "provider": "Faroe Islands Live"
       }
+    ],
+    [
+      "cam:warder:cv:ponta-preta",
+      "Sal – pláž Ponta Preta",
+      "https://s5.ipcamlive.com/streams/05wg1aju6p5kciene/stream.m3u8",
+      {
+        "country": "Kapverdy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Radio TV Sal One"
+      }
+    ],
+    [
+      "cam:warder:mq:anses-darlet-bourg",
+      "Les Anses d’Arlet – pláž a mólo",
+      "https://visionenvironnement.quanteec.com/contents/encodings/live/f3ae62bc-1ce5-47c7-746c-7561-6665-64-a852-a72748358790d/master.m3u8",
+      {
+        "country": "Martinik",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Vision-Environnement"
+      }
+    ],
+    [
+      "cam:warder:me:savin-kuk",
+      "Žabljak – Savin Kuk",
+      "https://s168.ipcamlive.com/streams/a8wr8uclzbfdby9oa/stream.m3u8",
+      {
+        "country": "Čierna Hora",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "TC Durmitor"
+      }
+    ],
+    [
+      "cam:warder:hn:roatan-cocoview-front",
+      "Roatán – pobrežie pri CoCo View",
+      null,
+      {
+        "country": "Honduras",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "CoCo View Resort",
+        "media_sources": [
+          [
+            "hls",
+            "https://live7.brownrice.com:444/cocoview1/cocoview1.stream/main_playlist.m3u8"
+          ]
+        ]
+      }
+    ],
+    [
+      "cam:warder:hn:roatan-cocoview-dock",
+      "Roatán – potápačské mólo CoCo View",
+      null,
+      {
+        "country": "Honduras",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "CoCo View Resort",
+        "media_sources": [
+          [
+            "hls",
+            "https://live7.brownrice.com:444/cocoview2/cocoview2.stream/main_playlist.m3u8"
+          ]
+        ]
+      }
+    ],
+    [
+      "cam:warder:hn:roatan-caribe-tesoro",
+      "Roatán – pobrežie pri Caribe Tesoro",
+      "https://s178.ipcamlive.com/streams/b2zds2furtxjjvqte/stream.m3u8",
+      {
+        "country": "Honduras",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Caribe Tesoro"
+      }
+    ],
+    [
+      "cam:warder:hn:roatan-divers-west-end",
+      "Roatán – West End, mólo Roatan Divers",
+      "https://s81.ipcamlive.com/streams/51hd2t9nswqcljcyt/stream.m3u8",
+      {
+        "country": "Honduras",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Roatan Divers"
+      }
     ]
   ]
 }
