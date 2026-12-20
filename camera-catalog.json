@@ -2646,6 +2646,66 @@
         "category": "Pobrežie",
         "provider": "WhatsUpCams"
       }
+    ],
+    [
+      "cam:warder:hr:pakostane-panorama",
+      "Pakoštane – pobrežná panoráma",
+      "https://cdn-001.whatsupcams.com/hls/hr_pakos1.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:jelsa-marina",
+      "Jelsa – prístav na ostrove Hvar",
+      "https://cdn-007.whatsupcams.com/hls/hr_jelsa01.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:si:brezice-hse",
+      "Brežice – priehrada na Sáve",
+      "https://cdn-005.whatsupcams.com/hls/si_hse4_2.m3u8",
+      {
+        "country": "Slovinsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:si:izola-belvedere",
+      "Izola – panoráma z Belvedere",
+      "https://cdn-004.whatsupcams.com/hls/si_izola3.m3u8",
+      {
+        "country": "Slovinsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:si:rogla-jurgovo",
+      "Rogla – zjazdovka Jurgovo",
+      "https://cdn-002.whatsupcams.com/hls/si_rogla5.m3u8",
+      {
+        "country": "Slovinsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "WhatsUpCams"
+      }
     ]
   ]
 }
