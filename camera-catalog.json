@@ -934,7 +934,7 @@
     [
       "cam:warder:ge:gudauri",
       "Gudauri – Hotel Carpe Diem",
-      "https://s46.ipcamlive.com/streams/2ed4mqnty2kskq81b/stream.m3u8",
+      "https://s46.ipcamlive.com/streams/2elqpueunzc7v529h/stream.m3u8",
       {
         "country": "Gruzínsko",
         "camera": true,
@@ -2165,6 +2165,78 @@
         "badge": "CAM",
         "category": "Pobrežie",
         "provider": "Las Rocas Resort"
+      }
+    ],
+    [
+      "cam:warder:eg:el-gouna-kbc",
+      "El Gouna – pláž pri Kiteboarding Club",
+      "https://stream.kiteboarding-club.com/live/webcam.m3u8",
+      {
+        "country": "Egypt",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Kiteboarding Club"
+      }
+    ],
+    [
+      "cam:warder:ma:banana-beach",
+      "Tamraght – Banana Beach",
+      "https://camserver2.in2thebeach.es/streams/banana_beach_morocco/index.m3u8",
+      {
+        "country": "Maroko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Zen Surf / in2theBeach"
+      }
+    ],
+    [
+      "cam:warder:ma:essaouira-ocean-vagabond",
+      "Essaouira – pobrežie pri Ocean Vagabond",
+      "https://visionenvironnement.quanteec.com/contents/encodings/live/1a755550-89aa-4e3c-746c-7561-6665-64-a3f8-e7e610cd32efd/master.m3u8",
+      {
+        "country": "Maroko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Ocean Vagabond / Vision-Environnement"
+      }
+    ],
+    [
+      "cam:warder:ba:blidinje-hajducke-vrleti",
+      "Blidinje – Hajdučke Vrleti",
+      "https://s21.ipcamlive.com/streams/153tacdbtyhqlanvn/stream.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "Blidinje.NET"
+      }
+    ],
+    [
+      "cam:warder:ba:kupres-kraljica-kupreska-kuca",
+      "Kupres – Ski Kraljica, Kupreška kuća",
+      "https://s175.ipcamlive.com/streams/afcg9bdkc7xn3sjo4/stream.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Ski Kraljica / Visit Kupres"
+      }
+    ],
+    [
+      "cam:warder:ba:kupres-kraljica-stozer",
+      "Kupres – Ski Kraljica, Stožer",
+      "https://s149.ipcamlive.com/streams/95h9pmsd2vqjecnll/stream.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Ski Kraljica / Visit Kupres"
       }
     ]
   ]
