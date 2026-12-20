@@ -2334,6 +2334,54 @@
         "category": "Hory",
         "provider": "Blidinje.NET"
       }
+    ],
+    [
+      "cam:warder:am:myler-angeline2-upper",
+      "Myler – horná stanica Angeline 2 (2 850 m)",
+      "https://livecam.myler.am/memfs/df3063f4-e117-4951-8d9c-9f8426af3b01.m3u8",
+      {
+        "country": "Arménsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Myler Mountain Resort"
+      }
+    ],
+    [
+      "cam:warder:am:myler-angeline-middle",
+      "Myler – medzistanica Angeline (2 100 m)",
+      "https://livecam.myler.am/memfs/d04d453d-adee-4db5-9043-2fbb81438648.m3u8",
+      {
+        "country": "Arménsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Myler Mountain Resort"
+      }
+    ],
+    [
+      "cam:warder:am:myler-velvet-slopes",
+      "Myler – zjazdovky z Velvetu (2 100 m)",
+      "https://livecam.myler.am/memfs/92779c57-cd18-4414-b6ab-bb8e654849bd.m3u8",
+      {
+        "country": "Arménsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Myler Mountain Resort"
+      }
+    ],
+    [
+      "cam:warder:am:myler-nares-express-bottom",
+      "Myler – dolná stanica Nare’s Express (2 000 m)",
+      "https://livecam.myler.am/memfs/e6da4394-e92a-4270-bce7-b7829e661e32.m3u8",
+      {
+        "country": "Arménsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Myler Mountain Resort"
+      }
     ]
   ]
 }
