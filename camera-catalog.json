@@ -3102,6 +3102,114 @@
         "category": "Prístavy",
         "provider": "Webcam România"
       }
+    ],
+    [
+      "cam:warder:ro:jurilovca-port",
+      "Jurilovca – prístav",
+      "https://s5.webcamromania.ro/tljurilovca/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:murighiol-port",
+      "Murighiol – prístav v delte Dunaja",
+      "https://w1.webcamromania.ro/murighiol/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:is:seljalandsdalur",
+      "Seljalandsdalur – bežkársky areál",
+      "https://bang.snerpa.is/live/live/seljalandsdalur_mark.stream/playlist.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Snerpa"
+      }
+    ],
+    [
+      "cam:warder:is:sundahofn-second",
+      "Ísafjörður – Sundahöfn, pohľad 2",
+      "https://bang.snerpa.is/live/live/sundahofn2.stream/playlist.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Snerpa"
+      }
+    ],
+    [
+      "cam:warder:is:hrafnseyri",
+      "Hrafnseyri – pohľad na Arnarfjörður",
+      "https://bang.snerpa.is/live/live/hrafnseyri.stream/playlist.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Snerpa"
+      }
+    ],
+    [
+      "cam:warder:is:osholaviti",
+      "Bolungarvík – maják Óshólaviti",
+      "https://bang.snerpa.is/live/live/osholaviti.stream/playlist.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Snerpa"
+      }
+    ],
+    [
+      "cam:warder:is:varmidalur",
+      "Önundarfjörður – Varmidalur",
+      "https://bang.snerpa.is/live/live/Varmidalur.stream/playlist.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Snerpa"
+      }
+    ],
+    [
+      "cam:warder:is:dynjandi",
+      "Arnarfjörður – vodopád Dynjandi",
+      "https://bang.snerpa.is/live/live/Dynjandi.stream/playlist.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Snerpa"
+      }
+    ],
+    [
+      "cam:warder:is:mjolkarvirkjun",
+      "Arnarfjörður – Mjólkárvirkjun",
+      "https://bang.snerpa.is/live/live/mjolka.stream/playlist.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Snerpa"
+      }
     ]
   ]
 }
