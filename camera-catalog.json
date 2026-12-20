@@ -3030,6 +3030,66 @@
         "category": "Pobrežie",
         "provider": "Snerpa"
       }
+    ],
+    [
+      "cam:warder:hr:senj-writers-park-path",
+      "Senj – chodník v Parku spisovateľov",
+      "https://cdn-007.whatsupcams.com/hls/hr_senj11.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:senj-riva-centre",
+      "Senj – promenáda pri centre",
+      "https://cdn-007.whatsupcams.com/hls/hr_senj03.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:baska-voda-panorama",
+      "Baška Voda – panoráma nad marinou",
+      "https://cdn-002.whatsupcams.com/hls/hr_baskavoda2.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:baska-voda-borik",
+      "Baška Voda – pohľad od Boriku na pláž Nikolina",
+      "https://cdn-008.whatsupcams.com/hls/hr_baskavoda5.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:tkon-ferry-terminal",
+      "Tkon – pohľad na trajektový terminál z obce",
+      "https://cdn-007.whatsupcams.com/hls/hr_tkon04.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "WhatsUpCams"
+      }
     ]
   ]
 }
