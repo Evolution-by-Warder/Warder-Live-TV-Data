@@ -293,20 +293,20 @@
     ],
     [
       "cam:warder:fo:torshavn",
-      "Tórshavn – prístav",
-      "https://s5.ipcamlive.com/streams/05tn5lhkfwu7dxdq0/stream.m3u8",
+      "Tórshavn – panoráma mesta",
+      "https://s5.ipcamlive.com/streams/05x0bjwad1sw2pgrr/stream.m3u8",
       {
         "country": "Faerské ostrovy",
         "camera": true,
         "badge": "CAM",
-        "category": "Prístavy",
+        "category": "Mestá",
         "provider": "Faroe Islands Live"
       }
     ],
     [
       "cam:warder:fo:gjogv",
       "Gjógv",
-      "https://s5.ipcamlive.com/streams/050lbb3zodhwgi5sk/stream.m3u8",
+      "https://s5.ipcamlive.com/streams/05nc6spvi8izeld2k/stream.m3u8",
       {
         "country": "Faerské ostrovy",
         "camera": true,
@@ -318,7 +318,7 @@
     [
       "cam:warder:fo:gasadalur",
       "Gásadalur",
-      "https://s27.ipcamlive.com/streams/1b1inzmhs9n5efghg/stream.m3u8",
+      "https://s27.ipcamlive.com/streams/1bfpjoua0bgmbiqfr/stream.m3u8",
       {
         "country": "Faerské ostrovy",
         "camera": true,
@@ -341,13 +341,13 @@
     ],
     [
       "cam:warder:fo:klaksvik",
-      "Klaksvík – prístav",
-      "https://s46.ipcamlive.com/streams/2e8rjlvcenye3tliv/stream.m3u8",
+      "Klaksvík – panoráma mesta",
+      "https://s46.ipcamlive.com/streams/2eb68u4vfblm3pwcn/stream.m3u8",
       {
         "country": "Faerské ostrovy",
         "camera": true,
         "badge": "CAM",
-        "category": "Prístavy",
+        "category": "Mestá",
         "provider": "Faroe Islands Live"
       }
     ],
@@ -1853,6 +1853,210 @@
         "badge": "CAM",
         "category": "Pobrežie",
         "provider": "Lomani Island Resort"
+      }
+    ],
+    [
+      "cam:warder:fo:bour",
+      "Bøur",
+      "https://s5.ipcamlive.com/streams/05vlt8f0uomd25dmz/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:fuglafjordur",
+      "Fuglafjørður – prístav",
+      "https://s27.ipcamlive.com/streams/1bjz8wpitlcms5lqz/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:klaksvik-nordhavn",
+      "Klaksvík – severný prístav",
+      "https://s5.ipcamlive.com/streams/05d8c1xodw6qy4emu/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Port of Klaksvík"
+      }
+    ],
+    [
+      "cam:warder:fo:kvivik",
+      "Kvívík",
+      "https://s5.ipcamlive.com/streams/05blmu95mjv4yarkf/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:leirvik",
+      "Leirvík",
+      "https://s27.ipcamlive.com/streams/1b2m5gjvf4vtdxdnq/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:mykines",
+      "Mykines",
+      "https://s27.ipcamlive.com/streams/1bqbgys2pt847dmcj/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:rituvik",
+      "Rituvík",
+      "https://s5.ipcamlive.com/streams/0585shtnqzo4hkgcu/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:skalavik",
+      "Skálavík",
+      "https://s2.ipcamlive.com/streams/02ok2edfer3z5bauu/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:sorvagur",
+      "Sørvágur",
+      "https://s44.ipcamlive.com/streams/2cpstrl9vqluiwydh/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:strendur",
+      "Strendur",
+      "https://s46.ipcamlive.com/streams/2e2ex9r3phaqj6fxn/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:sydrugota",
+      "Syðrugøta",
+      "https://s5.ipcamlive.com/streams/053e9azcavpitr4lo/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:tjornuvik",
+      "Tjørnuvík",
+      "https://s27.ipcamlive.com/streams/1bx0s32kvyoemfldn/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:toftir",
+      "Toftir",
+      "https://s5.ipcamlive.com/streams/05dmynrpbuiek1274/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:torshavn-sunnan",
+      "Tórshavn – prístav z juhu",
+      "https://s27.ipcamlive.com/streams/1bpdu9twrg4xp3ihk/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:vagur",
+      "Vágur – záliv",
+      "https://s46.ipcamlive.com/streams/2enzcileljg0kjipy/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:vatnsoyrar",
+      "Vatnsoyrar",
+      "https://s27.ipcamlive.com/streams/1bndsirjdyvhxegkf/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:vestmanna",
+      "Vestmanna – prístav",
+      "https://s27.ipcamlive.com/streams/1bhs6attryyz2v0kb/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Faroe Islands Live"
       }
     ]
   ]
