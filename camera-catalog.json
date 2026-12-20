@@ -3090,6 +3090,18 @@
         "category": "Prístavy",
         "provider": "WhatsUpCams"
       }
+    ],
+    [
+      "cam:warder:ro:sfantu-gheorghe-port",
+      "Sfântu Gheorghe – prístav v delte Dunaja",
+      "https://w2.webcamromania.ro/port_sf_gheorghe/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Webcam România"
+      }
     ]
   ]
 }
