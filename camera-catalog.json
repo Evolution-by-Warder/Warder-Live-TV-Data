@@ -2826,6 +2826,150 @@
         "category": "Prístavy",
         "provider": "WhatsUpCams"
       }
+    ],
+    [
+      "cam:warder:hr:moscenicka-draga-center",
+      "Mošćenička Draga – centrum",
+      "https://cdn-007.whatsupcams.com/hls/hr_mdraga04.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:nin-beach",
+      "Nin – pláž",
+      "https://cdn-007.whatsupcams.com/hls/hr_nin.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:porec-saint-sinner",
+      "Poreč – nábrežie pri Saint & Sinner",
+      "https://cdn-007.whatsupcams.com/hls/hr_porec02.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:brela-panorama",
+      "Brela – pobrežná panoráma",
+      "https://cdn-007.whatsupcams.com/hls/hr_brela02.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:koprivnica-zrinski",
+      "Koprivnica – námestie Zrinski trg",
+      "https://cdn-007.whatsupcams.com/hls/hr_koprivnica01.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:orebic-ferry",
+      "Orebić – trajektový prístav",
+      "https://cdn-007.whatsupcams.com/hls/hr_orebic01.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:porto-botte",
+      "Sardínia – pláž Porto Botte",
+      "https://cdn-007.whatsupcams.com/hls/it_giba01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hr:bol-center-marina",
+      "Brač – centrum a prístav v Bole",
+      "https://cdn-007.whatsupcams.com/hls/hr_bol05.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:sk:smrecany",
+      "Smrečany – bocianie hniezdo",
+      "https://kukaj.profi-net.sk/live/BOCIANY_SMRECANY.stream/playlist.m3u8",
+      {
+        "country": "Slovensko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Kukaj.sk"
+      }
+    ],
+    [
+      "cam:warder:sk:mnichova-lehota",
+      "Mníchova Lehota – bocianie hniezdo",
+      "https://kukaj.profi-net.sk/live/BOCIANY_MNICHOVALEHOTA.stream/playlist.m3u8",
+      {
+        "country": "Slovensko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Kukaj.sk"
+      }
+    ],
+    [
+      "cam:warder:sk:dolny-stal",
+      "Dolný Štál – bocianie hniezdo",
+      "https://kukaj.profi-net.sk/live/BOCIANY_DOLNYSTAL.stream/playlist.m3u8",
+      {
+        "country": "Slovensko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Kukaj.sk"
+      }
+    ],
+    [
+      "cam:warder:sk:likavka-krmidlo",
+      "Likavka – vtáčie kŕmidlo",
+      "https://kukaj.profi-net.sk/live/BUDKALIKAVKA.stream/playlist.m3u8",
+      {
+        "country": "Slovensko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Kukaj.sk"
+      }
     ]
   ]
 }
