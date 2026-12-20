@@ -2382,6 +2382,114 @@
         "category": "Lyžovanie",
         "provider": "Myler Mountain Resort"
       }
+    ],
+    [
+      "cam:warder:is:seydisfjordur-harbour",
+      "Seyðisfjörður – prístav",
+      "https://s74.ipcamlive.com/streams/4axbsung9uzcivmhq/stream.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Hafnir Múlaþings"
+      }
+    ],
+    [
+      "cam:warder:is:seydisfjordur-fjord",
+      "Seyðisfjörður – pohľad do fjordu",
+      "https://s44.ipcamlive.com/streams/2cuswuc9i7kpvx2yj/stream.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Hafnir Múlaþings"
+      }
+    ],
+    [
+      "cam:warder:lv:riga-port-panorama",
+      "Riga – panoráma prístavu",
+      "https://rop.lv/hls/cam1.m3u8",
+      {
+        "country": "Lotyšsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Rīgas brīvostas pārvalde"
+      }
+    ],
+    [
+      "cam:warder:lv:daugavgriva-lighthouse",
+      "Riga – maják Daugavgrīva",
+      "https://rop.lv/hls/cam5.m3u8",
+      {
+        "country": "Lotyšsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Rīgas brīvostas pārvalde"
+      }
+    ],
+    [
+      "cam:warder:xk:pristina-bus-station",
+      "Priština – autobusová stanica",
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/266-akn-5qn-yn0/index.m3u8",
+      {
+        "country": "Kosovo",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "GjirafaVideo"
+      }
+    ],
+    [
+      "cam:warder:xk:pristina-veternik-2",
+      "Priština – Veternik",
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/fow-fmi-937-dfk/index.m3u8",
+      {
+        "country": "Kosovo",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "GjirafaVideo"
+      }
+    ],
+    [
+      "cam:warder:xk:pristina-pejton-2",
+      "Priština – Pejton",
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/8r3-vis-lpe-q6i/index.m3u8",
+      {
+        "country": "Kosovo",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "GjirafaVideo"
+      }
+    ],
+    [
+      "cam:warder:xk:pristina-bregu-i-diellit-1",
+      "Priština – Bregu i Diellit, pohľad 1",
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/jrl-15u-0vp-6r8/index.m3u8",
+      {
+        "country": "Kosovo",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "GjirafaVideo"
+      }
+    ],
+    [
+      "cam:warder:xk:pristina-bregu-i-diellit-2",
+      "Priština – Bregu i Diellit, pohľad 2",
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/vq0-9f3-d9n-b77/index.m3u8",
+      {
+        "country": "Kosovo",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "GjirafaVideo"
+      }
     ]
   ]
 }
