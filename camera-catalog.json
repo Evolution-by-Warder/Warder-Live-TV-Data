@@ -3210,6 +3210,54 @@
         "category": "Príroda",
         "provider": "Snerpa"
       }
+    ],
+    [
+      "cam:warder:ad:ordino-babot",
+      "Ordino – panoráma od hotela abba Ordino Babot",
+      "https://video.abbahoteles.com/ad/2/master.m3u8",
+      {
+        "country": "Andorra",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "abba Hoteles"
+      }
+    ],
+    [
+      "cam:warder:hr:lumbarda-resort",
+      "Korčula – panoráma z Lumbarda Resort",
+      "https://cdn-004.whatsupcams.com/hls/hr_lumbardares01.m3u8",
+      {
+        "country": "Chorvátsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:ro:zanesti-airfield",
+      "Zănești – letisko v okrese Neamț",
+      "https://w2.webcamromania.ro/AerodromZarnesti/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Letiská",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:costinesti-faleza",
+      "Costinești – pobrežná promenáda",
+      "https://w2.webcamromania.ro/FalezaCostinesti/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Webcam România"
+      }
     ]
   ]
 }
