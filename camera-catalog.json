@@ -4086,6 +4086,150 @@
         "category": "Pláže",
         "provider": "Cabarete Palm Beach Condos"
       }
+    ],
+    [
+      "cam:warder:cz:webcamlive-559",
+      "Červenohorské sedlo – dojazd žltej zjazdovky",
+      "https://media.webcamlive.cz/webcamlive/streams/cam559.m3u8",
+      {
+        "country": "Česko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "WebCamLive.cz"
+      }
+    ],
+    [
+      "cam:warder:cz:webcamlive-815",
+      "Červenohorské sedlo – dojazd modrej zjazdovky",
+      "https://media.webcamlive.cz/webcamlive/streams/cam815.m3u8",
+      {
+        "country": "Česko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "WebCamLive.cz"
+      }
+    ],
+    [
+      "cam:warder:cz:webcamlive-967",
+      "Poděbrady – nábrežie z lode Král Jiří",
+      "https://media.webcamlive.cz/webcamlive/streams/cam967.m3u8",
+      {
+        "country": "Česko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "WebCamLive.cz"
+      }
+    ],
+    [
+      "cam:warder:cz:webcamlive-800",
+      "Rejvíz – bežkárska trasa pri chate Férovka",
+      "https://media.webcamlive.cz/webcamlive/streams/cam800.m3u8",
+      {
+        "country": "Česko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "WebCamLive.cz"
+      }
+    ],
+    [
+      "cam:warder:cz:webcamlive-977",
+      "Mezihoří pri Chomutove – malá zjazdovka",
+      "https://media.webcamlive.cz/webcamlive/streams/cam977.m3u8",
+      {
+        "country": "Česko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "WebCamLive.cz"
+      }
+    ],
+    [
+      "cam:warder:cz:webcamlive-512",
+      "Branná – lyžiarsky areál",
+      "https://media.webcamlive.cz/webcamlive/streams/cam512.m3u8",
+      {
+        "country": "Česko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "WebCamLive.cz"
+      }
+    ],
+    [
+      "cam:warder:cz:webcamlive-699",
+      "Dolní Lomná – chata Severka, otočný záber",
+      "https://media.webcamlive.cz/webcamlive/streams/cam699.m3u8",
+      {
+        "country": "Česko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "WebCamLive.cz"
+      }
+    ],
+    [
+      "cam:warder:cz:webcamlive-911",
+      "Filipovice – horná stanica lanovky",
+      "https://media.webcamlive.cz/webcamlive/streams/cam911.m3u8",
+      {
+        "country": "Česko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "WebCamLive.cz"
+      }
+    ],
+    [
+      "cam:warder:cz:webcamlive-151",
+      "Karolinka – otočný pohľad na lyžiarsky areál",
+      "https://media.webcamlive.cz/webcamlive/streams/cam151.m3u8",
+      {
+        "country": "Česko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "WebCamLive.cz"
+      }
+    ],
+    [
+      "cam:warder:cz:webcamlive-16",
+      "Troják – otočná kamera na svahu A",
+      "https://media.webcamlive.cz/webcamlive/streams/cam16.m3u8",
+      {
+        "country": "Česko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "WebCamLive.cz"
+      }
+    ],
+    [
+      "cam:warder:cz:webcamlive-2",
+      "Troják – nástup na vlek, svah A",
+      "https://media.webcamlive.cz/webcamlive/streams/cam2.m3u8",
+      {
+        "country": "Česko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "WebCamLive.cz"
+      }
+    ],
+    [
+      "cam:warder:cz:webcamlive-556",
+      "Branná – červená zjazdovka Jednička",
+      "https://media.webcamlive.cz/webcamlive/streams/cam556.m3u8",
+      {
+        "country": "Česko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "WebCamLive.cz"
+      }
     ]
   ]
 }
