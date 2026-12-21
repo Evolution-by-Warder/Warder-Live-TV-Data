@@ -3870,6 +3870,210 @@
         "category": "Pláže",
         "provider": "Kas vyksta Neringoje"
       }
+    ],
+    [
+      "cam:warder:fo:stykkid",
+      "Stykkið",
+      "https://s27.ipcamlive.com/streams/1baognfwhaxuhvedp/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:nolsoy",
+      "Nólsoy",
+      "https://s44.ipcamlive.com/streams/2cjsp5cuypqzei9iv/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:hestur",
+      "Hestur",
+      "https://s27.ipcamlive.com/streams/1bsurguvail9mqez7/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:tvoroyri",
+      "Tvøroyri – prístav",
+      "https://s46.ipcamlive.com/streams/2ecswoongnc859mqt/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:sandur",
+      "Sandur",
+      "https://s5.ipcamlive.com/streams/05auy4hkbemqie3qr/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:skopun-eystur",
+      "Skopun – východ",
+      "https://s27.ipcamlive.com/streams/1bbmns6l4jkwrxrqu/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:nordragota",
+      "Norðragøta",
+      "https://s5.ipcamlive.com/streams/05avgzilsdpwfuq2p/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:hvannasund",
+      "Hvannasund",
+      "https://s27.ipcamlive.com/streams/1berq8tnagsygpmq3/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:xk:batllave",
+      "Batllava – jazero",
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/csp-55q-v2g-cls/index.m3u8",
+      {
+        "country": "Kosovo",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Gjirafa Video"
+      }
+    ],
+    [
+      "cam:warder:xk:cagllavice-kosova",
+      "Çagllavicë – kruhový objazd",
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/0lw-i4w-afw-9pp/index.m3u8",
+      {
+        "country": "Kosovo",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Gjirafa Video"
+      }
+    ],
+    [
+      "cam:warder:xk:decan",
+      "Deçan – panoráma",
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/e1f-oy3-gat-494/index.m3u8",
+      {
+        "country": "Kosovo",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Gjirafa Video"
+      }
+    ],
+    [
+      "cam:warder:xk:fushe-kosova",
+      "Fushë Kosovë – panoráma",
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/5zv-jaz-xqj-y20/index.m3u8",
+      {
+        "country": "Kosovo",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Gjirafa Video"
+      }
+    ],
+    [
+      "cam:warder:xk:gjakove",
+      "Gjakovë – centrum",
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/txu-9qc-kab-9fm/index.m3u8",
+      {
+        "country": "Kosovo",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Gjirafa Video"
+      }
+    ],
+    [
+      "cam:warder:xk:prizren-ambienti",
+      "Prizren – panoráma centra a Kamenný most",
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/ot9-y9c-qoh-yoi/index.m3u8",
+      {
+        "country": "Kosovo",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Gjirafa Video"
+      }
+    ],
+    [
+      "cam:warder:xk:rrethi-i-arabeve",
+      "Priština – Rrethi i Arabëve",
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/6e1-odv-tb6-izw/index.m3u8",
+      {
+        "country": "Kosovo",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Gjirafa Video"
+      }
+    ],
+    [
+      "cam:warder:xk:brezovica",
+      "Brezovica – lyžiarske stredisko, pohľad 1",
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/2ou-jkw-pro-np1/index.m3u8",
+      {
+        "country": "Kosovo",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "Gjirafa Video"
+      }
+    ],
+    [
+      "cam:warder:xk:brezovica2",
+      "Brezovica – lyžiarske stredisko, pohľad 2",
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-slow/4ts-tn1-9do-044/index.m3u8",
+      {
+        "country": "Kosovo",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "Gjirafa Video"
+      }
     ]
   ]
 }
