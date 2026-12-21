@@ -3426,6 +3426,54 @@
         "category": "Mestá",
         "provider": "Webcam România"
       }
+    ],
+    [
+      "cam:warder:ro:wr-bvpruia",
+      "Poiana Brașov – zjazdovka Ruia",
+      "https://w2.webcamromania.ro/bvpruia/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-partiatransalpina",
+      "Vidra – horná zjazdovka Transalpina (2 000 m)",
+      "https://w1.webcamromania.ro/partiatransalpina/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-piataromanab",
+      "Bukurešť – námestie Piața Romană",
+      "https://s5.webcamromania.ro/piataromanab/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-orasulbrasov",
+      "Brașov – panoráma mesta z vrchu Tâmpa",
+      "https://w2.webcamromania.ro/OrasulBrasov/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Webcam România"
+      }
     ]
   ]
 }
