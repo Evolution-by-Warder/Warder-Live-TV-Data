@@ -3510,6 +3510,150 @@
         "category": "Lyžovanie",
         "provider": "Skijališta Crne Gore"
       }
+    ],
+    [
+      "cam:warder:bg:burgas-bogoridi",
+      "Burgas – centrum, bulvár Bogoridi",
+      "https://pics.smartburgas.eu/m3u8/burgas_town_Center.m3u8",
+      {
+        "country": "Bulharsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Smart Burgas"
+      }
+    ],
+    [
+      "cam:warder:bg:burgas-atanasovsko",
+      "Burgas – Atanasovské jazero",
+      "https://pics.smartburgas.eu/m3u8/biorasnoobrasie.m3u8",
+      {
+        "country": "Bulharsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Smart Burgas"
+      }
+    ],
+    [
+      "cam:warder:bg:burgas-kooperator",
+      "Burgas – križovatka Kooperator",
+      "https://pics.smartburgas.eu/m3u8/kooperator.m3u8",
+      {
+        "country": "Bulharsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Smart Burgas"
+      }
+    ],
+    [
+      "cam:warder:no:bergen-aasaneveien",
+      "Bergen – Åsaneveien",
+      "https://stream1.vossaskyen.no/bt/Aasanevegen.stream/chunklist_w385070760.m3u8",
+      {
+        "country": "Nórsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Bergens Tidende"
+      }
+    ],
+    [
+      "cam:warder:no:bergen-danmarksplass",
+      "Bergen – Danmarksplass",
+      "https://stream1.vossaskyen.no/bt/Danmarksplass.stream/chunklist_w1204912616.m3u8",
+      {
+        "country": "Nórsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Bergens Tidende"
+      }
+    ],
+    [
+      "cam:warder:no:bergen-vagen",
+      "Bergen – prístav Vågen",
+      "https://stream1.vossaskyen.no/bt/Vaagen.stream/chunklist_w1039039998.m3u8",
+      {
+        "country": "Nórsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Bergens Tidende"
+      }
+    ],
+    [
+      "cam:warder:kr:yongpyong-red",
+      "Yongpyong – zjazdovka Red",
+      "https://live.yongpyong.co.kr/cam08/index.m3u8",
+      {
+        "country": "Južná Kórea",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "MONA Yongpyong"
+      }
+    ],
+    [
+      "cam:warder:kr:yongpyong-pink",
+      "Yongpyong – zjazdovka Pink",
+      "https://live.yongpyong.co.kr/cam10/index.m3u8",
+      {
+        "country": "Južná Kórea",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "MONA Yongpyong"
+      }
+    ],
+    [
+      "cam:warder:kr:yongpyong-yellow",
+      "Yongpyong – zjazdovka Yellow",
+      "https://live.yongpyong.co.kr/cam11/index.m3u8",
+      {
+        "country": "Južná Kórea",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "MONA Yongpyong"
+      }
+    ],
+    [
+      "cam:warder:kr:yongpyong-megagreen",
+      "Yongpyong – zjazdovka Megagreen",
+      "https://live.yongpyong.co.kr/cam04/index.m3u8",
+      {
+        "country": "Južná Kórea",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "MONA Yongpyong"
+      }
+    ],
+    [
+      "cam:warder:kr:yongpyong-balwangsan",
+      "Yongpyong – Balwangsan Skywalk",
+      "https://live.yongpyong.co.kr/cam01/index.m3u8",
+      {
+        "country": "Južná Kórea",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "MONA Yongpyong"
+      }
+    ],
+    [
+      "cam:warder:kr:yongpyong-entrance",
+      "Yongpyong – vstup do strediska",
+      "https://live.yongpyong.co.kr/cam05/index.m3u8",
+      {
+        "country": "Južná Kórea",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "MONA Yongpyong"
+      }
     ]
   ]
 }
