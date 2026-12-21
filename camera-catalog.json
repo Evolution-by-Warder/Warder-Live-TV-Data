@@ -4230,6 +4230,18 @@
         "category": "Lyžovanie",
         "provider": "WebCamLive.cz"
       }
+    ],
+    [
+      "cam:warder:is:hlidarfjall-strytuskali",
+      "Akureyri – Hlíðarfjall, panoráma od Strýtuskáli",
+      "https://s175.ipcamlive.com/streams/afe5mnbzqxvauw2he/stream.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Hlíðarfjall Akureyri"
+      }
     ]
   ]
 }
