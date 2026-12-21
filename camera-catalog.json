@@ -3834,6 +3834,42 @@
         "category": "Pláže",
         "provider": "CocoLaPalm / EarthCam"
       }
+    ],
+    [
+      "cam:warder:me:kolasin-k8-top",
+      "Kolašin 1600 – horná stanica lanovky K8",
+      "https://skijalista.me/api/kamere/k8-okretna/video/1cam.m3u8",
+      {
+        "country": "Čierna Hora",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Skijališta Crne Gore"
+      }
+    ],
+    [
+      "cam:warder:lt:nida-baltic-beach",
+      "Nida – pláž pri Baltskom mori",
+      "https://s27.ipcamlive.com/streams/1bzqncimdh4w0n5yw/stream.m3u8",
+      {
+        "country": "Litva",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Neringa Municipality"
+      }
+    ],
+    [
+      "cam:warder:lt:juodkrante-baltic-beach",
+      "Juodkrantė – pláž pri Baltskom mori",
+      "https://s46.ipcamlive.com/streams/2etjlsm9pvye4wpgx/stream.m3u8",
+      {
+        "country": "Litva",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Kas vyksta Neringoje"
+      }
     ]
   ]
 }
