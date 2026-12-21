@@ -4404,6 +4404,8 @@
 ["cam:warder:ai:meads-bay-malliouhana","Meads Bay – pláž pri Malliouhana","https://video1.earthcam.com/myearthcam/4d309381a7623d3b8eabc66d3458b14a.flv/playlist.m3u8",{"country":"Anguilla","camera":true,"badge":"CAM","category":"Pláže","provider":"EarthCam / Malliouhana"}],
 ["cam:warder:hk:grantham-academy","Grantham Hospital – pohľad z Jockey Club Building","https://s131.ipcamlive.com/streams/83c5l3rtbuqbfa0ow/stream.m3u8",{"country":"Hongkong","camera":true,"badge":"CAM","category":"Mestá","provider":"Hong Kong Hospital Authority"}],
 ["cam:warder:hk:grantham-main-block","Grantham Hospital – pohľad z hlavnej budovy","https://s179.ipcamlive.com/streams/b3g17up5uhaol0eyi/stream.m3u8",{"country":"Hongkong","camera":true,"badge":"CAM","category":"Mestá","provider":"Hong Kong Hospital Authority"}],
-["cam:warder:hk:grantham-heart-centre","Grantham Hospital – pohľad z Kwok Tak Seng Heart Centre","https://s180.ipcamlive.com/streams/b4iyvlp3zz4fg608j/stream.m3u8",{"country":"Hongkong","camera":true,"badge":"CAM","category":"Mestá","provider":"Hong Kong Hospital Authority"}]
+["cam:warder:hk:grantham-heart-centre","Grantham Hospital – pohľad z Kwok Tak Seng Heart Centre","https://s180.ipcamlive.com/streams/b4iyvlp3zz4fg608j/stream.m3u8",{"country":"Hongkong","camera":true,"badge":"CAM","category":"Mestá","provider":"Hong Kong Hospital Authority"}],
+["cam:warder:hk:kwong-wah","Kwong Wah Hospital – Kwong Wa Street","https://s81.ipcamlive.com/streams/51o5pbzm0wdtczrjc/stream.m3u8",{"country":"Hongkong","camera":true,"badge":"CAM","category":"Mestá","provider":"Hong Kong Hospital Authority"}],
+["cam:warder:hk:kai-tak-a","Kai Tak Hospital – pohľad z detskej nemocnice (A)","https://s72.ipcamlive.com/streams/48e4mr5ztva8yisi6/stream.m3u8",{"country":"Hongkong","camera":true,"badge":"CAM","category":"Mestá","provider":"Hong Kong Hospital Authority"}]
   ]
 }
