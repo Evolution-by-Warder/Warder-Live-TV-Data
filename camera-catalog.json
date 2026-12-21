@@ -4350,6 +4350,54 @@
         "category": "Príroda",
         "provider": "KUKAJ.sk"
       }
+    ],
+    [
+      "cam:warder:ky:casa-caribe",
+      "Grand Cayman – Seven Mile Beach, Casa Caribe",
+      "https://s69.ipcamlive.com/streams/45wl1ocg6nucehxqq/stream.m3u8",
+      {
+        "country": "Kajmanie ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Casa Caribe / IPCamLive"
+      }
+    ],
+    [
+      "cam:warder:ky:meridian",
+      "Grand Cayman – Seven Mile Beach, The Meridian",
+      "https://s90.ipcamlive.com/streams/5aujszou84wnibpvh/stream.m3u8",
+      {
+        "country": "Kajmanie ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "The Meridian / IPCamLive"
+      }
+    ],
+    [
+      "cam:warder:ky:south-bay-beach-club",
+      "Grand Cayman – Seven Mile Beach, South Bay Beach Club",
+      "https://s81.ipcamlive.com/streams/51q7daqpkchzavwzb/stream.m3u8",
+      {
+        "country": "Kajmanie ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "South Bay Beach Club / IPCamLive"
+      }
+    ],
+    [
+      "cam:warder:mx:cancun-nizuc-beach",
+      "Cancún – pláž NIZUC",
+      "https://s81.ipcamlive.com/streams/51r542ythee6dlnac/stream.m3u8",
+      {
+        "country": "Mexiko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "NIZUC Resort & Spa / IPCamLive"
+      }
     ]
   ]
 }
