@@ -3654,6 +3654,186 @@
         "category": "Doprava",
         "provider": "MONA Yongpyong"
       }
+    ],
+    [
+      "cam:warder:mu:port-louis-abercrombie",
+      "Port Louis – Abercrombie",
+      "https://stream.myt.mu/prod/ABERCROMBIE.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Mauritius Telecom"
+      }
+    ],
+    [
+      "cam:warder:mu:port-louis-casernes-brabant",
+      "Port Louis – Casernes, Brabant Street",
+      "https://stream.myt.mu/prod/CASERNES_BRABANT_STREET.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Mauritius Telecom"
+      }
+    ],
+    [
+      "cam:warder:mu:port-louis-casernes-centrum",
+      "Port Louis – Casernes, smer centrum",
+      "https://stream.myt.mu/prod/CASERNES_CITY_CENTRE.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Mauritius Telecom"
+      }
+    ],
+    [
+      "cam:warder:mu:port-louis-deschartes",
+      "Port Louis – križovatka Deschartres Street",
+      "https://stream.myt.mu/prod/DESCHARTES_JUNCTION.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Mauritius Telecom"
+      }
+    ],
+    [
+      "cam:warder:mu:port-louis-gare-du-nord-2",
+      "Port Louis – Gare du Nord, autobusová stanica",
+      "https://stream.myt.mu/prod/GARD_DU_NORD_2.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Mauritius Telecom"
+      }
+    ],
+    [
+      "cam:warder:mu:port-louis-old-moka-road",
+      "Port Louis – Old Moka Road",
+      "https://stream.myt.mu/prod/OLD_MOKA_ROAD.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Mauritius Telecom"
+      }
+    ],
+    [
+      "cam:warder:mu:port-louis-orleans",
+      "Port Louis – Orléans Street",
+      "https://stream.myt.mu/prod/ORLEANS_STREET.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Mauritius Telecom"
+      }
+    ],
+    [
+      "cam:warder:mu:port-louis-plaine-lauzun-sever",
+      "Port Louis – Plaine Lauzun, sever",
+      "https://stream.myt.mu/prod/PLAINE_LAUZUN_NORTH.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Mauritius Telecom"
+      }
+    ],
+    [
+      "cam:warder:mu:port-louis-plaine-lauzun-juh",
+      "Port Louis – Plaine Lauzun, juh",
+      "https://stream.myt.mu/prod/PLAINE_LAUZUN_SOUTH.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Mauritius Telecom"
+      }
+    ],
+    [
+      "cam:warder:mu:port-louis-queen-street-1",
+      "Port Louis – Queen Street, pohľad 1",
+      "https://stream.myt.mu/prod/QUEEN_STREET_1.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Mauritius Telecom"
+      }
+    ],
+    [
+      "cam:warder:mu:port-louis-queen-street-2",
+      "Port Louis – Queen Street, pohľad 2",
+      "https://stream.myt.mu/prod/QUEEN_STREET_2.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Mauritius Telecom"
+      }
+    ],
+    [
+      "cam:warder:mu:port-louis-immaculee",
+      "Port Louis – križovatka pri Immaculée",
+      "https://stream.myt.mu/prod/immaculee.stream_720p/playlist.m3u8",
+      {
+        "country": "Maurícius",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Mauritius Telecom"
+      }
+    ],
+    [
+      "cam:warder:is:grimsey-1",
+      "Grímsey – prístav, pohľad 1",
+      "https://myndavelar.port.is/grimsey1/index.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Port of Akureyri"
+      }
+    ],
+    [
+      "cam:warder:is:grimsey-2",
+      "Grímsey – prístav, pohľad 2",
+      "https://myndavelar.port.is/grimsey2/index.m3u8",
+      {
+        "country": "Island",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Port of Akureyri"
+      }
+    ],
+    [
+      "cam:warder:jm:negril-cocolapalm",
+      "Negril – Seven Mile Beach, CocoLaPalm",
+      "https://video1.earthcam.com/myearthcam/eb1bf0a53bae412e8e207e8ddf18de5a.flv/playlist.m3u8",
+      {
+        "country": "Jamajka",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "CocoLaPalm / EarthCam"
+      }
     ]
   ]
 }
