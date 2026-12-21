@@ -3258,6 +3258,174 @@
         "category": "Pobrežie",
         "provider": "Webcam România"
       }
+    ],
+    [
+      "cam:warder:ro:wr-partiasfgheorghe",
+      "Straja – zjazdovka Sfântul Gheorghe",
+      "https://w1.webcamromania.ro/partiasfgheorghe/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-sboppaltinis",
+      "Păltiniș – zjazdovka Oncești",
+      "https://w1.webcamromania.ro/sboppaltinis/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-casapoporului",
+      "Bukurešť – Palác parlamentu a Národná katedrála",
+      "https://s5.webcamromania.ro/casapoporului/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-7svvatradornei",
+      "Vatra Dornei – centrum kúpeľného mesta",
+      "https://w2.webcamromania.ro/7svvatradornei/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-cjpalbastra",
+      "Mărișel – modrá zjazdovka",
+      "https://w2.webcamromania.ro/cjpalbastra/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-falticeni",
+      "Fălticeni – panoráma mesta",
+      "https://w1.webcamromania.ro/falticeni/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-wrcam-141",
+      "Ceahlău – severozápadný pohľad z vrchu Toaca",
+      "https://w3.webcamromania.ro/wrcam_141/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-partiagraitoarefoto",
+      "Vârtop – zjazdovka Piatra Grăitoare",
+      "https://w3.webcamromania.ro/partiagraitoarefoto/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-fishermancolibita",
+      "Colibița – jazero pri Fisherman's Resort",
+      "https://w2.webcamromania.ro/FishermanColibita/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Jazerá",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-cetatearasnov",
+      "Râșnov – pevnosť",
+      "https://w1.webcamromania.ro/cetatearasnov/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pamiatky",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-cabanadochia",
+      "Ceahlău – horská chata Dochia",
+      "https://w2.webcamromania.ro/CabanaDochia/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-mestecanis",
+      "Mestecăniș – horský priesmyk",
+      "https://w1.webcamromania.ro/mestecanis/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-svcampulungmoldovenesc",
+      "Câmpulung Moldovenesc – pohľad na mesto",
+      "https://w2.webcamromania.ro/svcampulungmoldovenesc/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Webcam România"
+      }
+    ],
+    [
+      "cam:warder:ro:wr-piatauniriiiasi",
+      "Iași – námestie Piața Unirii",
+      "https://w1.webcamromania.ro/piatauniriiiasi/index.m3u8",
+      {
+        "country": "Rumunsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Webcam România"
+      }
     ]
   ]
 }
