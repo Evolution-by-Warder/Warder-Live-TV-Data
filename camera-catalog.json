@@ -4290,6 +4290,66 @@
         "category": "Pobrežie",
         "provider": "in2theBeach"
       }
+    ],
+    [
+      "cam:warder:fo:kaldbak",
+      "Kaldbak – záliv a prístav",
+      "https://s27.ipcamlive.com/streams/1b4hrz8zpfic25uld/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:kollafjordur",
+      "Kollafjørður – fjord zo Signabøuru",
+      "https://s27.ipcamlive.com/streams/1bb0nrtnzosdegymu/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:hoyvik",
+      "Tórshavn – Hoyvík",
+      "https://s27.ipcamlive.com/streams/1br4xzh9c1o38ugke/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:fo:velbastadur",
+      "Velbastaður – pobrežie ostrova Streymoy",
+      "https://s5.ipcamlive.com/streams/05ijwoa5k0vdgikr2/stream.m3u8",
+      {
+        "country": "Faerské ostrovy",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Faroe Islands Live"
+      }
+    ],
+    [
+      "cam:warder:sk:krmidlo-fatra-real",
+      "Vtáčie kŕmidlo Fatra Real",
+      "https://kukaj.profi-net.sk:443/live/SPEVAVCERK2.stream/playlist.m3u8",
+      {
+        "country": "Slovensko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "KUKAJ.sk"
+      }
     ]
   ]
 }
