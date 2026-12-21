@@ -4400,6 +4400,7 @@
       }
     ],
 ["cam:warder:sx:sea-palace-great-bay","Philipsburg – pláž Great Bay pri Sea Palace","https://s132.ipcamlive.com/streams/84ri4lano5aj9tklo/stream.m3u8",{"country":"Svätý Martin (hol.)","camera":true,"badge":"CAM","category":"Pláže","provider":"Sea Palace Resort"}],
-["cam:warder:mq:anses-darlet-zaliv","Les Anses d’Arlet – záliv a kotvisko","https://visionenvironnement.quanteec.com/contents/encodings/live/8cdb559a-eaa6-46ad-746c-7561-6665-64-807c-ea68d53b4326d/master.m3u8",{"country":"Martinik","camera":true,"badge":"CAM","category":"Pobrežie","provider":"Vision-Environnement"}]
+["cam:warder:mq:anses-darlet-zaliv","Les Anses d’Arlet – záliv a kotvisko","https://visionenvironnement.quanteec.com/contents/encodings/live/8cdb559a-eaa6-46ad-746c-7561-6665-64-807c-ea68d53b4326d/master.m3u8",{"country":"Martinik","camera":true,"badge":"CAM","category":"Pobrežie","provider":"Vision-Environnement"}],
+["cam:warder:ai:meads-bay-malliouhana","Meads Bay – pláž pri Malliouhana","https://video1.earthcam.com/myearthcam/4d309381a7623d3b8eabc66d3458b14a.flv/playlist.m3u8",{"country":"Anguilla","camera":true,"badge":"CAM","category":"Pláže","provider":"EarthCam / Malliouhana"}]
   ]
 }
