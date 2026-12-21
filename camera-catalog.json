@@ -3474,6 +3474,42 @@
         "category": "Mestá",
         "provider": "Webcam România"
       }
+    ],
+    [
+      "cam:warder:me:kolasin-troglava",
+      "Kolašin 1600 – výhľad od reštaurácie Troglava",
+      "https://skijalista.me/api/kamere/restoran/video/2cam.m3u8",
+      {
+        "country": "Čierna Hora",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Skijališta Crne Gore"
+      }
+    ],
+    [
+      "cam:warder:me:kolasin-k8-base",
+      "Kolašin 1600 – nástupná stanica lanovky K8",
+      "https://skijalista.me/api/kamere/k8-pocetna/video/3cam.m3u8",
+      {
+        "country": "Čierna Hora",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Skijališta Crne Gore"
+      }
+    ],
+    [
+      "cam:warder:me:kolasin-sidro",
+      "Kolašin 1600 – vlek Sidro",
+      "https://skijalista.me/api/kamere/sidro/video/4cam.m3u8",
+      {
+        "country": "Čierna Hora",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Skijališta Crne Gore"
+      }
     ]
   ]
 }
