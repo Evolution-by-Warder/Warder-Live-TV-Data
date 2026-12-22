@@ -4554,6 +4554,66 @@
         "category": "Pobrežie",
         "provider": "in2theBeach"
       }
+    ],
+    [
+      "cam:warder:ba:vivo-ah-poljice",
+      "Jahorina – ApartHotel Poljice",
+      "https://livestream.vivo.ba/ah-poljice.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "VIVO"
+      }
+    ],
+    [
+      "cam:warder:ba:vivo-hotel-horizont",
+      "Jahorina – Hotel Horizont, zjazdovka",
+      "https://livestream.vivo.ba/hotel-horizont.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "VIVO"
+      }
+    ],
+    [
+      "cam:warder:ba:vivo-hotel-lavina",
+      "Jahorina – Hotel Lavina, svah",
+      "https://livestream.vivo.ba/hotel-lavina.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "VIVO"
+      }
+    ],
+    [
+      "cam:warder:ba:vivo-hotel-termag",
+      "Jahorina – Hotel Termag, panoráma Poljice",
+      "https://livestream.vivo.ba/hotel-termag.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "VIVO"
+      }
+    ],
+    [
+      "cam:warder:ba:vivo-ravna-planina",
+      "Ravna Planina – pohľad na zjazdovku",
+      "https://livestream.vivo.ba/ravna-planina.m3u8",
+      {
+        "country": "Bosna a Hercegovina",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "VIVO"
+      }
     ]
   ]
 }
