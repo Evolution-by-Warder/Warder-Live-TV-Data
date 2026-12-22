@@ -4434,6 +4434,90 @@
     ["cam:warder:ro:digi-vaslui","Vaslui – kruhový objazd v meste","https://digilive.rcs-rds.ro/digilivedge/vaslui_desktop.stream/index.m3u8",{"country":"Rumunsko","camera":true,"badge":"CAM","category":"Doprava","provider":"DIGI România"}],
     ["cam:warder:lt:aukstagire","Aukštagirė – dolná stanica vleku","https://stream.tlist.eu/memfs/003fccf7-8078-4ffe-b0bd-3ee62a678ae9.m3u8",{"country":"Litva","camera":true,"badge":"CAM","category":"Lyžovanie","provider":"Aukštagirė / Lietuvos Kameros (CC BY 4.0)"}],
     ["cam:warder:lt:vilnius-white-bridge","Vilnius – Biely most cez Neris","https://tiesiogiai.kameros.com/stream/cam1.m3u8",{"country":"Litva","camera":true,"badge":"CAM","category":"Mestá","provider":"Lietuvos Kameros"}],
-    ["cam:warder:lt:plytine","Vilnius – motokárová dráha Plytinė","https://live3.plytineskartodromas.lt/memfs/33d223e3-52ba-4729-bcef-ce5519234b58.m3u8",{"country":"Litva","camera":true,"badge":"CAM","category":"Mestá","provider":"Plytinės kartodromas (CC BY 4.0)"}]
+    ["cam:warder:lt:plytine","Vilnius – motokárová dráha Plytinė","https://live3.plytineskartodromas.lt/memfs/33d223e3-52ba-4729-bcef-ce5519234b58.m3u8",{"country":"Litva","camera":true,"badge":"CAM","category":"Mestá","provider":"Plytinės kartodromas (CC BY 4.0)"}],
+    [
+      "cam:warder:lv:riekstukalns-hlavna",
+      "Riekstukalns – hlavná zjazdovka",
+      "https://s75.ipcamlive.com/streams/4bry9zbeh2osajumk/stream.m3u8",
+      {
+        "country": "Lotyšsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Riekstukalns"
+      }
+    ],
+    [
+      "cam:warder:lv:zagarkalns-cirulkalns",
+      "Cēsis – Cīruļkalns / Žagarkalns",
+      "https://s75.ipcamlive.com/streams/4b1y6sgcoorldnqke/stream.m3u8",
+      {
+        "country": "Lotyšsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Žagarkalns"
+      }
+    ],
+    [
+      "cam:warder:lv:zagarkalns-cirulkalns-opacne",
+      "Cēsis – Žagarkalns / Cīruļkalns",
+      "https://s75.ipcamlive.com/streams/4bisy41wenk3pfgox/stream.m3u8",
+      {
+        "country": "Lotyšsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Žagarkalns"
+      }
+    ],
+    [
+      "cam:warder:lv:zagarkalns-vrchol",
+      "Cēsis – Žagarkalns, hlavný vrchol",
+      "https://s75.ipcamlive.com/streams/4bumknuip9vqba08s/stream.m3u8",
+      {
+        "country": "Lotyšsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Žagarkalns"
+      }
+    ],
+    [
+      "cam:warder:lv:zagarkalns-skolska",
+      "Cēsis – Žagarkalns, školská zjazdovka",
+      "https://s75.ipcamlive.com/streams/4bmpmzrbbzhgudqus/stream.m3u8",
+      {
+        "country": "Lotyšsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Žagarkalns"
+      }
+    ],
+    [
+      "cam:warder:lv:zagarkalns-vyuka",
+      "Cēsis – Žagarkalns, výuková zóna",
+      "https://s75.ipcamlive.com/streams/4bsjxfrphfamj8auw/stream.m3u8",
+      {
+        "country": "Lotyšsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Žagarkalns"
+      }
+    ],
+    [
+      "cam:warder:lv:zagarkalns-rozhliadna",
+      "Cēsis – Žagarkalns, pohľad z rozhľadne",
+      "https://s46.ipcamlive.com/streams/2egcmd5mpwo0vnvsr/stream.m3u8",
+      {
+        "country": "Lotyšsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Žagarkalns"
+      }
+    ]
   ]
 }
