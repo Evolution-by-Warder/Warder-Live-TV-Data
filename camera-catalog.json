@@ -4518,6 +4518,42 @@
         "category": "Lyžovanie",
         "provider": "Žagarkalns"
       }
+    ],
+    [
+      "cam:warder:es:tenerife-el-medano",
+      "Tenerife – pláž El Médano",
+      "https://s170.ipcamlive.com/streams/aauirzoqaxumecths/stream.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "in2theBeach"
+      }
+    ],
+    [
+      "cam:warder:es:lanzarote-la-santa",
+      "Lanzarote – La Santa, rezort na pobreží",
+      "https://s167.ipcamlive.com/streams/a7lccrdd6o7lmuy9q/stream.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "in2theBeach"
+      }
+    ],
+    [
+      "cam:warder:es:tenerife-altagay",
+      "Tenerife – prírodné bazény Altagay",
+      "https://s61.ipcamlive.com/streams/3dvty0pxmbvobfgq8/stream.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "in2theBeach"
+      }
     ]
   ]
 }
