@@ -4431,6 +4431,9 @@
     ["cam:warder:ro:digi-resita","Reșița – pohľad na centrum","https://digilive.rcs-rds.ro/digilivedge/resita_desktop.stream/index.m3u8",{"country":"Rumunsko","camera":true,"badge":"CAM","category":"Mestá","provider":"DIGI România"}],
     ["cam:warder:ro:digi-satu-mare","Satu Mare – centrum","https://digilive.rcs-rds.ro/digilivedge/satu_mare_desktop.stream/index.m3u8",{"country":"Rumunsko","camera":true,"badge":"CAM","category":"Mestá","provider":"DIGI România"}],
     ["cam:warder:ro:digi-slatina","Slatina – panoráma mesta","https://digilive.rcs-rds.ro/digilivedge/slatina_desktop.stream/index.m3u8",{"country":"Rumunsko","camera":true,"badge":"CAM","category":"Mestá","provider":"DIGI România"}],
-    ["cam:warder:ro:digi-vaslui","Vaslui – kruhový objazd v meste","https://digilive.rcs-rds.ro/digilivedge/vaslui_desktop.stream/index.m3u8",{"country":"Rumunsko","camera":true,"badge":"CAM","category":"Doprava","provider":"DIGI România"}]
+    ["cam:warder:ro:digi-vaslui","Vaslui – kruhový objazd v meste","https://digilive.rcs-rds.ro/digilivedge/vaslui_desktop.stream/index.m3u8",{"country":"Rumunsko","camera":true,"badge":"CAM","category":"Doprava","provider":"DIGI România"}],
+    ["cam:warder:lt:aukstagire","Aukštagirė – dolná stanica vleku","https://stream.tlist.eu/memfs/003fccf7-8078-4ffe-b0bd-3ee62a678ae9.m3u8",{"country":"Litva","camera":true,"badge":"CAM","category":"Lyžovanie","provider":"Aukštagirė / Lietuvos Kameros (CC BY 4.0)"}],
+    ["cam:warder:lt:vilnius-white-bridge","Vilnius – Biely most cez Neris","https://tiesiogiai.kameros.com/stream/cam1.m3u8",{"country":"Litva","camera":true,"badge":"CAM","category":"Mestá","provider":"Lietuvos Kameros"}],
+    ["cam:warder:lt:plytine","Vilnius – motokárová dráha Plytinė","https://live3.plytineskartodromas.lt/memfs/33d223e3-52ba-4729-bcef-ce5519234b58.m3u8",{"country":"Litva","camera":true,"badge":"CAM","category":"Mestá","provider":"Plytinės kartodromas (CC BY 4.0)"}]
   ]
 }
