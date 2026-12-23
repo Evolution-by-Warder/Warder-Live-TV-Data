@@ -5550,6 +5550,174 @@
         "category": "Pláže",
         "provider": "WebcamGreece"
       }
+    ],
+    [
+      "cam:warder:it:cala-sabina-golfo-aranci",
+      "Sardínia – Cala Sabina, Golfo Aranci",
+      "https://cdn-005.whatsupcams.com/hls/it_golfoaranci02.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:windsurf-village-porto-pollo",
+      "Sardínia – Porto Pollo – Windsurf Village",
+      "https://cdn-008.whatsupcams.com/hls/it_palau14.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:spiaggia-bianca-golfo-aranci",
+      "Sardínia – Spiaggia Bianca, Golfo Aranci",
+      "https://cdn-007.whatsupcams.com/hls/it_golfoaranci03.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:poetto-quinta-fermata",
+      "Sardínia – Cagliari – pláž Poetto, Quinta Fermata",
+      "https://cdn-007.whatsupcams.com/hls/it_cagliari02.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:la-rena-bianca-santa-teresa-gallura",
+      "Sardínia – Santa Teresa Gallura – pláž Rena Bianca",
+      "https://cdn-007.whatsupcams.com/hls/it_santateresa05.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:la-stalla-mugoni-alghero",
+      "Sardínia – Alghero – pláž La Stalla, Mugoni",
+      "https://cdn-006.whatsupcams.com/hls/it_alghero03.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:la-sciumara-palau",
+      "Sardínia – Palau – záliv La Sciumara",
+      "https://cdn-002.whatsupcams.com/hls/it_palau10.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:cala-sassari-golfo-aranci",
+      "Sardínia – Cala Sassari, Golfo Aranci",
+      "https://cdn-005.whatsupcams.com/hls/it_golfoaranci01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:cala-gavetta-la-maddalena",
+      "Sardínia – La Maddalena – prístav Cala Gavetta",
+      "https://cdn-007.whatsupcams.com/hls/it_lamaddalena03.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:punta-saline-olbia",
+      "Sardínia – Olbia – pláž Le Saline",
+      "https://cdn-005.whatsupcams.com/hls/it_olbia02.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:sarchittu",
+      "Sardínia – S’Archittu – pobrežie",
+      "https://cdn-005.whatsupcams.com/hls/it_cuglieri01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:is-arutas-cabras",
+      "Sardínia – Cabras – pláž Is Arutas",
+      "https://cdn-005.whatsupcams.com/hls/it_oristano04.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:terza-spiaggia-golfo-aranci",
+      "Sardínia – Golfo Aranci – Terza Spiaggia",
+      "https://cdn-008.whatsupcams.com/hls/it_golfoaranci04.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:cala-sinzias-castidias",
+      "Sardínia – Castiadas – pláž Cala Sinzias",
+      "https://cdn-007.whatsupcams.com/hls/it_castidias01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
     ]
   ]
 }
