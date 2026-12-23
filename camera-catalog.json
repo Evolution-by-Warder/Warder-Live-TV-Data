@@ -5718,6 +5718,78 @@
         "category": "Pláže",
         "provider": "Panoramicams / WhatsUpCams"
       }
+    ],
+    [
+      "cam:warder:by:silichi-3",
+      "Siliči – zjazdovka č. 3",
+      null,
+      {
+        "country": "Bielorusko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Siliči / Ivideon",
+        "media_sources": [
+          [
+            "hls",
+            "https://openapi-alpha.ivideon.com/cameras/100-1b416b6c618cdeba7bb27681407c5f7c:720896/live_stream?op=GET&access_token=public&format=hls"
+          ]
+        ]
+      }
+    ],
+    [
+      "cam:warder:by:silichi-skolsky",
+      "Siliči – cvičný svah",
+      null,
+      {
+        "country": "Bielorusko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Siliči / Ivideon",
+        "media_sources": [
+          [
+            "hls",
+            "https://openapi-alpha.ivideon.com/cameras/100-1b416b6c618cdeba7bb27681407c5f7c:458752/live_stream?op=GET&access_token=public&format=hls"
+          ]
+        ]
+      }
+    ],
+    [
+      "cam:warder:by:silichi-main",
+      "Siliči – lyžiarsky svah a vleky",
+      null,
+      {
+        "country": "Bielorusko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Lyžovanie",
+        "provider": "Siliči / Ivideon",
+        "media_sources": [
+          [
+            "hls",
+            "https://openapi-alpha.ivideon.com/cameras/100-1b416b6c618cdeba7bb27681407c5f7c:131072/live_stream?op=GET&access_token=public&format=hls"
+          ]
+        ]
+      }
+    ],
+    [
+      "cam:warder:by:silichi-ice-rink",
+      "Siliči – kryté klzisko",
+      null,
+      {
+        "country": "Bielorusko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Šport",
+        "provider": "Siliči / Ivideon",
+        "media_sources": [
+          [
+            "hls",
+            "https://openapi-alpha.ivideon.com/cameras/100-1b416b6c618cdeba7bb27681407c5f7c:589824/live_stream?op=GET&access_token=public&format=hls"
+          ]
+        ]
+      }
     ]
   ]
 }
