@@ -4902,6 +4902,186 @@
         "category": "Mestá",
         "provider": "Kyrgyztelecom"
       }
+    ],
+    [
+      "cam:warder:gr:meteogriva-analipsi-beach",
+      "Kréta – pláž Analipsi",
+      "https://stream.meteocamgp.com/HersonisosAnalipsi/video.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "MeteoGriva"
+      }
+    ],
+    [
+      "cam:warder:gr:meteogriva-sirtaki",
+      "Kréta – Analipsi, panoráma obce a mora",
+      "https://stream.meteocamgp.com/sirtaki/video.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Sirtaki Tavern / MeteoGriva"
+      }
+    ],
+    [
+      "cam:warder:gr:meteogriva-griva2",
+      "Griva – pohľad na obec a údolie",
+      "https://stream.meteocamgp.com/griva2/index.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "MeteoGriva"
+      }
+    ],
+    [
+      "cam:warder:gr:meteogriva-griva3",
+      "Griva – centrum obce",
+      "https://stream.meteocamgp.com/griva3/video.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "MeteoGriva"
+      }
+    ],
+    [
+      "cam:warder:gr:meteogriva-griva4",
+      "Griva – výhľad na hory Paiko",
+      "https://stream.meteocamgp.com/griva4/video.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "MeteoGriva"
+      }
+    ],
+    [
+      "cam:warder:gr:livecameras-anti1",
+      "Antikyra – prístav a záliv",
+      "https://livecameras.gr:30443/live/anti1/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "LiveCameras.gr"
+      }
+    ],
+    [
+      "cam:warder:gr:livecameras-anti2",
+      "Antikyra – horská panoráma",
+      "https://livecameras.gr:30443/live/anti2/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "LiveCameras.gr"
+      }
+    ],
+    [
+      "cam:warder:gr:livecameras-kopa1",
+      "Agios Dimitrios – panoráma Boiótie",
+      "https://livecameras.gr:30443/live/kopa1/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "LiveCameras.gr"
+      }
+    ],
+    [
+      "cam:warder:gr:livecameras-andro1",
+      "Andronianoi – panoráma ostrova Euboia",
+      "https://livecameras.gr:30443/live/andro1/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "LiveCameras.gr"
+      }
+    ],
+    [
+      "cam:warder:gr:livecameras-gaval1",
+      "Gavalou – pohľad na obec",
+      "https://livecameras.gr:30443/live/gaval1/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "LiveCameras.gr"
+      }
+    ],
+    [
+      "cam:warder:gr:livecameras-dika1",
+      "Dikastro – horská obec",
+      "https://livecameras.gr:30443/live/dika1/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "LiveCameras.gr"
+      }
+    ],
+    [
+      "cam:warder:gr:livecameras-zeri1",
+      "Zeriki – horská panoráma",
+      "https://livecameras.gr:30443/live/zeri1/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "LiveCameras.gr"
+      }
+    ],
+    [
+      "cam:warder:gr:livecameras-kala2",
+      "Kalamata – panoráma mesta",
+      "https://livecameras.gr:30443/live/kala2/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "LiveCameras.gr"
+      }
+    ],
+    [
+      "cam:warder:gr:livecameras-pram1",
+      "Pramanta – obec a pohorie Tzoumerka",
+      "https://livecameras.gr:30443/live/pram1/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "LiveCameras.gr"
+      }
+    ],
+    [
+      "cam:warder:pt:meo-esposende-farol",
+      "Esposende – ústie rieky Cávado a pobrežie",
+      "https://video-auth1.iol.pt/beachcam/bcfarolesposende/playlist.m3u8",
+      {
+        "country": "Portugalsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "MEO Beachcam / Câmara Municipal de Esposende"
+      }
     ]
   ]
 }
