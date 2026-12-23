@@ -5382,6 +5382,174 @@
         "category": "Pláže",
         "provider": "Mareta View / Camsecure"
       }
+    ],
+    [
+      "cam:warder:it:capo-testa-santa-teresa-gallura",
+      "Sardínia – Capo Testa, Santa Teresa Gallura",
+      "https://cdn-006.whatsupcams.com/hls/it_santateresa03.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:torre-dei-corsari",
+      "Sardínia – pláž Torre dei Corsari",
+      "https://cdn-008.whatsupcams.com/hls/it_arbus01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:porto-taverna",
+      "Sardínia – pláž Porto Taverna",
+      "https://cdn-006.whatsupcams.com/hls/it_loiri01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:porto-pollo-le-dune",
+      "Sardínia – Porto Pollo, Le Dune",
+      "https://cdn-006.whatsupcams.com/hls/it_palau02.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:piscina-rei-capo-ferrato",
+      "Sardínia – pláž Piscina Rei",
+      "https://cdn-007.whatsupcams.com/hls/it_muravera02.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:punta-trettu",
+      "Sardínia – Punta Trettu, lagúna",
+      "https://cdn-007.whatsupcams.com/hls/it_sangiovannisuergiu01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:san-pasquale-culuccia",
+      "Sardínia – San Pasquale, Culuccia",
+      "https://cdn-005.whatsupcams.com/hls/it_santateresa01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:la-liccia-rena-majori",
+      "Sardínia – pláž La Liccia, Rena Majori",
+      "https://cdn-005.whatsupcams.com/hls/it_santateresa02.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:san-giovanni-di-sinis",
+      "Sardínia – San Giovanni di Sinis",
+      "https://cdn-006.whatsupcams.com/hls/it_oristano01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:museddu-ogliastra-cardedu",
+      "Sardínia – pláž Museddu, Cardedu",
+      "https://cdn-007.whatsupcams.com/hls/it_cardedu01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:gr:kalamaki",
+      "Kréta – pláž Kalamaki",
+      "https://trx.ntls.gr/kalamaki2/stream.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "NTLS"
+      }
+    ],
+    [
+      "cam:warder:gr:lentas",
+      "Kréta – pláž Lentas",
+      "https://trx.ntls.gr/lentas/stream.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "NTLS"
+      }
+    ],
+    [
+      "cam:warder:gr:limnos-dafni",
+      "Limnos – Dafni, panoráma obce",
+      "https://mediacp.alphastream.eu/dafni/index.fmp4.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "LimnosLive / MeteoLive"
+      }
+    ],
+    [
+      "cam:warder:gr:pefkos",
+      "Rodos – hlavná pláž Pefkos",
+      "https://s153.ipcamlive.com/streams/99qnzhef0ohwq4sal/stream.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "WebcamGreece"
+      }
     ]
   ]
 }
