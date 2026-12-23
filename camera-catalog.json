@@ -4614,6 +4614,150 @@
         "category": "Lyžovanie",
         "provider": "VIVO"
       }
+    ],
+    [
+      "cam:warder:gy:pixels-cam1",
+      "Georgetown – Harbour Bridge, východ",
+      "https://stream.pixelsgy.com/hls/cam1_master/index.m3u8",
+      {
+        "country": "Guyana",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Pixels Guyana"
+      }
+    ],
+    [
+      "cam:warder:gy:pixels-cam2",
+      "Harbour Bridge – západ",
+      "https://stream.pixelsgy.com/hls/cam2_master/index.m3u8",
+      {
+        "country": "Guyana",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Pixels Guyana"
+      }
+    ],
+    [
+      "cam:warder:gy:pixels-cam3",
+      "Diamond – East Bank Demerara",
+      "https://stream.pixelsgy.com/hls/cam3_master/index.m3u8",
+      {
+        "country": "Guyana",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Pixels Guyana"
+      }
+    ],
+    [
+      "cam:warder:gy:pixels-cam4",
+      "Georgetown – križovatka DSL",
+      "https://stream.pixelsgy.com/hls/cam4_master/index.m3u8",
+      {
+        "country": "Guyana",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Pixels Guyana"
+      }
+    ],
+    [
+      "cam:warder:gy:pixels-cam6",
+      "Houston – East Bank Demerara",
+      "https://stream.pixelsgy.com/hls/cam6_master/index.m3u8",
+      {
+        "country": "Guyana",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Pixels Guyana"
+      }
+    ],
+    [
+      "cam:warder:gy:pixels-cam9",
+      "Vreed en Hoop – križovatka",
+      "https://stream.pixelsgy.com/hls/cam9_master/index.m3u8",
+      {
+        "country": "Guyana",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Pixels Guyana"
+      }
+    ],
+    [
+      "cam:warder:gy:pixels-cam11",
+      "Mon Repos – hlavná cesta",
+      "https://stream.pixelsgy.com/hls/cam11_master/index.m3u8",
+      {
+        "country": "Guyana",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "Pixels Guyana"
+      }
+    ],
+    [
+      "cam:warder:mo:dsat-63",
+      "Most Sai Van – smer Macao",
+      "https://streaming1.dsatmacau.com/traffic/b1312.m3u8",
+      {
+        "country": "Macao – OAO Číny",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "DSAT Macao"
+      }
+    ],
+    [
+      "cam:warder:mo:dsat-96",
+      "Most Amizade – panoráma smer Macao",
+      "https://streaming1.dsatmacau.com/traffic/b1025.m3u8",
+      {
+        "country": "Macao – OAO Číny",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "DSAT Macao"
+      }
+    ],
+    [
+      "cam:warder:mo:dsat-107",
+      "Most Sai Van – stred, smer Macao",
+      "https://streaming1.dsatmacau.com/traffic/b1245.m3u8",
+      {
+        "country": "Macao – OAO Číny",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "DSAT Macao"
+      }
+    ],
+    [
+      "cam:warder:mo:dsat-161",
+      "Most Macao – strana Macao, smer Taipa",
+      "https://streaming1.dsatmacau.com/traffic/b1411.m3u8",
+      {
+        "country": "Macao – OAO Číny",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "DSAT Macao"
+      }
+    ],
+    [
+      "cam:warder:mo:dsat-163",
+      "Most Macao – stred, smer Macao",
+      "https://streaming1.dsatmacau.com/traffic/b1439.m3u8",
+      {
+        "country": "Macao – OAO Číny",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Doprava",
+        "provider": "DSAT Macao"
+      }
     ]
   ]
 }
