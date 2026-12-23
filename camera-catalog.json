@@ -5190,6 +5190,198 @@
         "category": "Hory",
         "provider": "LiveCameras.gr"
       }
+    ],
+    [
+      "cam:warder:au:brunswick",
+      "Brunswick Heads – pobrežie a vlnolam",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/brunswickheadscamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:coffs-harbour-2",
+      "Coffs Harbour – prístav a lodná rampa",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/coffspolecamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:cudgen",
+      "Cudgen – ústie rieky a pobrežie",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/cudgencamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:evans-head",
+      "Evans Head – pláž a ústie rieky",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/evansheadcamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:yamba",
+      "Iluka / Yamba – pobrežie",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/ilukacamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:nambucca-heads",
+      "Nambucca Heads – pobrežie a vlny",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/nambuccacamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:port-macquarie",
+      "Port Macquarie – pobrežná panoráma",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/portmacquariecamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:south-west-rocks-and-macleay-river-1",
+      "South West Rocks – pobrežie",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/sthwestrockscamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:south-west-rocks-and-macleay-river-2",
+      "Macleay River – ústie rieky",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/sthwestrockspolecamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:tweed-heads",
+      "Tweed Heads – pobrežie",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/tweedriverbarcamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:tweed-heads-entrance",
+      "Tweed Heads – vjazd do prístavu",
+      "https://streaming-au.coastalcoms.com/cw/tweedriverstaticcamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:shoal-bay-port-stephens",
+      "Shoal Bay (Port Stephens) – záliv",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/shoalbaycamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:au:moruya",
+      "Moruya – ústie rieky",
+      "https://d1nm4r8e5x1rwd.cloudfront.net/cw/moruyacamera.stream/playlist.m3u8",
+      {
+        "country": "Austrália",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Transport for NSW"
+      }
+    ],
+    [
+      "cam:warder:es:sada-beach",
+      "Sada – pláž a záliv",
+      "https://cam.morando.es/hikvision/stream.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Morando"
+      }
+    ],
+    [
+      "cam:warder:es:sada-marina",
+      "Sada – promenáda a marina",
+      "https://cam.morando.es/reolink/stream.m3u8",
+      {
+        "country": "Španielsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Morando"
+      }
+    ],
+    [
+      "cam:warder:pt:sagres-mareta",
+      "Sagres – pláž Mareta",
+      "https://camsecure.co/HLS/sagressholidays.m3u8",
+      {
+        "country": "Portugalsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Mareta View / Camsecure"
+      }
     ]
   ]
 }
