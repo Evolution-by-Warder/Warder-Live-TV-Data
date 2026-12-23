@@ -2133,8 +2133,8 @@
     ],
     [
       "cam:warder:hn:roatan-caribe-tesoro",
-      "Roatán – pobrežie pri Caribe Tesoro",
-      "https://s178.ipcamlive.com/streams/b2zds2furtxjjvqte/stream.m3u8",
+      "Roatán – West Bay, pobrežie pri Caribe Tesoro",
+      "https://s40.ipcamlive.com/streams/28jwddzxy6bncqg4o/stream.m3u8",
       {
         "country": "Honduras",
         "camera": true,
@@ -6029,6 +6029,18 @@
         "badge": "CAM",
         "category": "Pláže",
         "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:hn:roatan-caribe-tesoro-pool",
+      "Roatán – Caribe Tesoro, panoráma mora a bazéna",
+      "https://s178.ipcamlive.com/streams/b2aiooqxdk4zefrey/stream.m3u8",
+      {
+        "country": "Honduras",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Caribe Tesoro"
       }
     ]
   ]
