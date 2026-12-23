@@ -5082,6 +5082,114 @@
         "category": "Pobrežie",
         "provider": "MEO Beachcam / Câmara Municipal de Esposende"
       }
+    ],
+    [
+      "cam:warder:vn:c2sky-kite",
+      "Mũi Né – pláž pri C2SKY Kite Center",
+      "https://cam2.178-104-233-208.sslip.io/kite/index.m3u8",
+      {
+        "country": "Vietnam",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "C2SKY"
+      }
+    ],
+    [
+      "cam:warder:vn:c2sky-wing",
+      "Mũi Né – pláž pri C2SKY Wingfoil Center",
+      "https://cam2.178-104-233-208.sslip.io/wing/index.m3u8",
+      {
+        "country": "Vietnam",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "C2SKY"
+      }
+    ],
+    [
+      "cam:warder:gr:parn1",
+      "Acharnes – panoráma hôr",
+      "https://livecameras.gr:30443/live/parn1/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "LiveCameras.gr"
+      }
+    ],
+    [
+      "cam:warder:gr:dros2",
+      "Drosia (Attika) – panoráma obce",
+      "https://livecameras.gr:30443/live/dros2/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "LiveCameras.gr"
+      }
+    ],
+    [
+      "cam:warder:gr:thiv1",
+      "Thiva – panoráma mesta",
+      "https://livecameras.gr:30443/live/thiv1/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "LiveCameras.gr"
+      }
+    ],
+    [
+      "cam:warder:gr:koro1",
+      "Koromilia (Messénia) – horská obec",
+      "https://livecameras.gr:30443/live/koro1/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "LiveCameras.gr"
+      }
+    ],
+    [
+      "cam:warder:gr:mavr1",
+      "Mavroudi – údolie pri Igoumenitse",
+      "https://livecameras.gr:30443/live/mavr1/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "LiveCameras.gr"
+      }
+    ],
+    [
+      "cam:warder:gr:trip1",
+      "Tripoli (Arkádia) – panoráma mesta",
+      "https://livecameras.gr:30443/live/trip1/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "LiveCameras.gr"
+      }
+    ],
+    [
+      "cam:warder:gr:fyli1",
+      "Fyli – horská panoráma",
+      "https://livecameras.gr:30443/live/fyli1/playlist.m3u8",
+      {
+        "country": "Grécko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "LiveCameras.gr"
+      }
     ]
   ]
 }
