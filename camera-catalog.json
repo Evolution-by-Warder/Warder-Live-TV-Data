@@ -5790,6 +5790,246 @@
           ]
         ]
       }
+    ],
+    [
+      "cam:warder:it:la-marinedda-isola-rossa",
+      "Sardínia – La Marinedda, Isola Rossa",
+      "https://cdn-005.whatsupcams.com/hls/it_agultu01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:putzu-idu-capo-mannu",
+      "Sardínia – Putzu Idu – Capo Mannu",
+      "https://cdn-006.whatsupcams.com/hls/it_oristano05.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:isola-rossa",
+      "Sardínia – Isola Rossa – pláž",
+      "https://cdn-005.whatsupcams.com/hls/it_agultu02.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:golfo-di-olbia",
+      "Sardínia – Olbia – záliv",
+      "https://cdn-005.whatsupcams.com/hls/it_olbia05.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:cala-pischina",
+      "Sardínia – Aglientu – Cala Pischina",
+      "https://cdn-006.whatsupcams.com/hls/it_aglientu03.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:windsurf-club-cagliari",
+      "Sardínia – Cagliari – Windsurf Club",
+      "https://cdn-008.whatsupcams.com/hls/it_cagliari03.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:ezzi-mannu-stintino",
+      "Sardínia – Stintino – pláž Ezzi Mannu",
+      "https://cdn-005.whatsupcams.com/hls/it_stintino02.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:bosa-marina",
+      "Sardínia – Bosa Marina – pláž",
+      "https://cdn-002.whatsupcams.com/hls/it_bosa01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:maragnani-valledoria",
+      "Sardínia – Valledoria – pláž Maragnani",
+      "https://cdn-006.whatsupcams.com/hls/it_valledoria01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:monte-moro-costa-smeralda",
+      "Sardínia – Costa Smeralda – panoráma Monte Moro",
+      "https://cdn-006.whatsupcams.com/hls/it_arzachena03.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:sa-barra-sant-antioco",
+      "Sardínia – Sant’Antioco – Sa Barra",
+      "https://cdn-006.whatsupcams.com/hls/it_santantioco01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:santa-teresa-gallura",
+      "Sardínia – Santa Teresa Gallura – panoráma pobrežia",
+      "https://cdn-006.whatsupcams.com/hls/it_santateresa04.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:sarchitteddu-sarena-scoada",
+      "Sardínia – S’Architteddu – S’Arena Scoada",
+      "https://cdn-006.whatsupcams.com/hls/it_oristano02.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:platamona-terzo-pettine-sassari",
+      "Sardínia – Sassari – pláž Platamona, Terzo Pettine",
+      "https://cdn-007.whatsupcams.com/hls/it_sassari04.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:torre-grande-oristano",
+      "Sardínia – Oristano – pláž Torre Grande",
+      "https://cdn-006.whatsupcams.com/hls/it_oristano03.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:la-conia-golfo-di-arzachena",
+      "Sardínia – Cannigione – pláž La Conia",
+      "https://cdn-006.whatsupcams.com/hls/it_arzachena06.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:marina-di-orosei",
+      "Sardínia – Marina di Orosei – pláž",
+      "https://cdn-006.whatsupcams.com/hls/it_orosei01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:ponte-caprera-la-maddalena",
+      "Sardínia – La Maddalena – most na Capreru",
+      "https://cdn-005.whatsupcams.com/hls/it_lamaddalena01.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Príroda",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:porto-pollo-redbull",
+      "Sardínia – Porto Pollo – Red Bull Qualifier",
+      "https://cdn-005.whatsupcams.com/hls/it_palau12.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
+    ],
+    [
+      "cam:warder:it:spiaggia-san-pietro-mare-valledoria",
+      "Sardínia – Valledoria – pláž San Pietro a Mare",
+      "https://cdn-005.whatsupcams.com/hls/it_valledoria02.m3u8",
+      {
+        "country": "Taliansko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Panoramicams / WhatsUpCams"
+      }
     ]
   ]
 }
