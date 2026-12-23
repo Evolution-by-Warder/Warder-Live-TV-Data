@@ -4758,6 +4758,150 @@
         "category": "Doprava",
         "provider": "DSAT Macao"
       }
+    ],
+    [
+      "cam:warder:nz:corolive-whangamata",
+      "Whangamatā – panoráma pobrežia",
+      "https://api.corolive.nz/memfs/d456ab62-df95-4872-a96a-734ff455996e.m3u8",
+      {
+        "country": "Nový Zéland",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "CoroLive"
+      }
+    ],
+    [
+      "cam:warder:nz:corolive-thames",
+      "Thames – pobrežie z výšky",
+      "https://api.corolive.nz/memfs/afb4677d-4dc4-44e9-94dd-de5fb0b68c29.m3u8",
+      {
+        "country": "Nový Zéland",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "CoroLive"
+      }
+    ],
+    [
+      "cam:warder:nz:predictwind-orakei-marina",
+      "Auckland – Ōrākei Marina",
+      "https://stream.predictwind.com/hls/Orakei-Marina/index.m3u8",
+      {
+        "country": "Nový Zéland",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Prístavy",
+        "provider": "Ōrākei Marina / PredictWind"
+      }
+    ],
+    [
+      "cam:warder:nz:predictwind-kohi-yacht-club",
+      "Auckland – Kohimarama, pohľad na záliv",
+      "https://stream.predictwind.com/hls/Kohi-Yacht-Club/index.m3u8",
+      {
+        "country": "Nový Zéland",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pobrežie",
+        "provider": "Kohimarama Yacht Club / PredictWind"
+      }
+    ],
+    [
+      "cam:warder:kg:elcat-karakol-vezd",
+      "Karakol – vstup do mesta",
+      "https://webcam.elcat.kg/Karakol_Vezd_25_11_2019/index.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "ElCat"
+      }
+    ],
+    [
+      "cam:warder:kg:kt-camera37",
+      "Boom – horská roklina a cesta k Issyk-Kul",
+      "https://stream.kt.kg:5443/live/camera37.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "Kyrgyztelecom"
+      }
+    ],
+    [
+      "cam:warder:kg:kt-camera16",
+      "Balykchy – pláž Green City, jazero Issyk-Kul",
+      "https://stream.kt.kg:5443/live/camera16.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Pláže",
+        "provider": "Kyrgyztelecom"
+      }
+    ],
+    [
+      "cam:warder:kg:kt-camera42",
+      "Bosteri – panoráma pri jazere Issyk-Kul",
+      "https://stream.kt.kg:5443/live/camera42.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Kyrgyztelecom"
+      }
+    ],
+    [
+      "cam:warder:kg:kt-camera21",
+      "Tüp – panoráma obce a jazera",
+      "https://stream.kt.kg:5443/live/camera21.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Kyrgyztelecom"
+      }
+    ],
+    [
+      "cam:warder:kg:kt-camera12",
+      "Karakol – panoráma mesta",
+      "https://stream.kt.kg:5443/live/camera12.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Kyrgyztelecom"
+      }
+    ],
+    [
+      "cam:warder:kg:kt-camera39",
+      "Karkyra – panoráma hôr",
+      "https://stream.kt.kg:5443/live/camera39.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Hory",
+        "provider": "Kyrgyztelecom"
+      }
+    ],
+    [
+      "cam:warder:kg:kt-camera19",
+      "Bokonbajevo – panoráma južného pobrežia Issyk-Kul",
+      "https://stream.kt.kg:5443/live/camera19.m3u8",
+      {
+        "country": "Kirgizsko",
+        "camera": true,
+        "badge": "CAM",
+        "category": "Mestá",
+        "provider": "Kyrgyztelecom"
+      }
     ]
   ]
 }
