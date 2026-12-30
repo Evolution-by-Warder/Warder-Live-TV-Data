@@ -62,7 +62,11 @@ def project(source,output,section):
     # Original indexed identities/labels and country groups are preserved
     # verbatim; only the generation fingerprint changes to the pure manifest.
     metadata['generation']=generation(new)
-    raw=gzip.compress(encode(metadata),compresslevel=9,mtime=0);h=sha(raw);relative='search/'+section+'-'+h[:12]+'.json.gz'
+    raw=gzip.compress(encode(metadata),compresslevel=9,mtime=0)
+    # Python/zlib versions differ only in the gzip OS header byte. Normalize
+    # it to the original Unix value so existing approved hashes stay stable.
+    raw=raw[:9]+bytes([3])+raw[10:]
+    h=sha(raw);relative='search/'+section+'-'+h[:12]+'.json.gz'
     store(output,prefix+'/'+relative,raw);new['search_indices']={section:[relative,h,len(raw)]}
     manifest=encode(new);store(output,prefix+'/catalog.json',manifest)
     return {'countries':len(new['countries']),'rows':len(ids),'search_rows':sum(len(v) for v in metadata['countries'].values()),'source_shard_bytes':old_bytes,'pure_shard_bytes':new_bytes,'old_manifest_bytes':(source/('catalog.json' if is_camera else 'catalog-v2.json')).stat().st_size,'new_manifest_bytes':len(manifest),'old_search_bytes':ref[2],'new_search_bytes':len(raw),'manifest_sha256':sha(manifest),'countries_sizes':summary}
