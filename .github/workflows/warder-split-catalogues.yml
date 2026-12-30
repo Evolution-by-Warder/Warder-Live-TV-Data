@@ -1,0 +1,43 @@
+name: Refresh independent TV and webcam catalogues
+on:
+  push:
+    branches: [main]
+    paths:
+      - catalog.json
+      - catalog-v2.json
+      - countries/**
+      - search/**
+      - tools/split_catalogues.py
+      - .github/workflows/warder-split-catalogues.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: warder-module-data-projection
+  cancel-in-progress: false
+jobs:
+  project:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Materialize and publish pure catalogues
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git reset --hard origin/main
+            git clean -fd -- tv webcam
+            python3 tools/split_catalogues.py . . >/tmp/warder-projection-summary.json
+            git add -- tv webcam
+            if git diff --cached --quiet; then exit 0; fi
+            python3 -c 'import subprocess; paths=subprocess.check_output(["git","diff","--cached","--name-status"]).decode().splitlines(); assert all(x.split("\t")[0] in ("A","M") and x.split("\t")[1].startswith(("tv/","webcam/")) for x in paths)'
+            git commit -m "Refresh independent TV and webcam catalogue projections"
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch origin main
+          done
+          exit 1
